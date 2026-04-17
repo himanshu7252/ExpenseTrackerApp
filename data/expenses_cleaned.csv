@@ -1,0 +1,1494 @@
+expense_id,date,category,amount,payment_method,merchant,month_year,day_name,weekday_index
+EXP-001426,2024-10-16,Entertainment,124.8,Card,BookMyShow,2024-10,Wednesday,2
+EXP-000580,2024-10-16,Shopping,273.65,Cash,Amazon,2024-10,Wednesday,2
+EXP-000962,2024-10-17,Travel,151.01,Upi,Uber,2024-10,Thursday,3
+EXP-001079,2024-10-17,Entertainment,203.64,Upi,Netflix,2024-10,Thursday,3
+EXP-000481,2024-10-17,Education,364.71,Upi,Udemy,2024-10,Thursday,3
+EXP-000281,2024-10-18,Entertainment,165.11,Upi,BookMyShow,2024-10,Friday,4
+EXP-001396,2024-10-18,Others,71.06,Card,Petty Cash,2024-10,Friday,4
+EXP-000305,2024-10-18,Food,20.41,Upi,Zomato,2024-10,Friday,4
+EXP-000033,2024-10-18,Others,53.35,Upi,Petty Cash,2024-10,Friday,4
+EXP-001355,2024-10-18,Entertainment,191.37,Card,Spotify,2024-10,Friday,4
+EXP-000790,2024-10-18,Shopping,295.24,Netbanking,Myntra,2024-10,Friday,4
+EXP-001312,2024-10-18,Groceries,63.9,Netbanking,Reliance Fresh,2024-10,Friday,4
+EXP-000766,2024-10-18,Groceries,122.9,Upi,BigBasket,2024-10,Friday,4
+EXP-000666,2024-10-19,Entertainment,205.74,Card,Gaming Store,2024-10,Saturday,5
+EXP-000274,2024-10-19,Rent,1551.4,Upi,Property Manager,2024-10,Saturday,5
+EXP-000332,2024-10-20,Rent,1297.07,Netbanking,Housing Society,2024-10,Sunday,6
+EXP-000805,2024-10-20,Rent,1062.06,Cash,Housing Society,2024-10,Sunday,6
+EXP-000448,2024-10-21,Food,49.96,Upi,Zomato,2024-10,Monday,0
+EXP-000891,2024-10-22,Travel,177.56,Upi,Fuel Station,2024-10,Tuesday,1
+EXP-001449,2024-10-22,Shopping,342.69,Upi,Myntra,2024-10,Tuesday,1
+EXP-001423,2024-10-23,Food,28.14,Cash,Zomato,2024-10,Wednesday,2
+EXP-000349,2024-10-25,Food,66.94,Netbanking,Office Canteen,2024-10,Friday,4
+EXP-000519,2024-10-26,Groceries,171.39,Card,Reliance Fresh,2024-10,Saturday,5
+EXP-000851,2024-10-26,Groceries,63.69,Wallet,Reliance Fresh,2024-10,Saturday,5
+EXP-000009,2024-10-26,Others,70.57,Cash,Gift Shop,2024-10,Saturday,5
+EXP-000667,2024-10-26,Travel,174.5,Card,Ola,2024-10,Saturday,5
+EXP-001493,2024-10-26,Groceries,96.23,Upi,BigBasket,2024-10,Saturday,5
+EXP-000032,2024-10-27,Utilities,150.22,Unknown,Electricity Board,2024-10,Sunday,6
+EXP-000972,2024-10-27,Others,105.46,Card,Petty Cash,2024-10,Sunday,6
+EXP-000084,2024-10-28,Groceries,67.26,Wallet,Reliance Fresh,2024-10,Monday,0
+EXP-001322,2024-10-29,Entertainment,110.29,Netbanking,Gaming Store,2024-10,Tuesday,1
+EXP-000050,2024-10-29,Utilities,68.23,Upi,Broadband Provider,2024-10,Tuesday,1
+EXP-000701,2024-10-29,Food,54.76,Upi,Swiggy,2024-10,Tuesday,1
+EXP-000130,2024-10-29,Food,74.29,Cash,Office Canteen,2024-10,Tuesday,1
+EXP-001093,2024-10-30,Healthcare,355.8,Card,Clinic,2024-10,Wednesday,2
+EXP-000526,2024-10-30,Utilities,160.0,Upi,Broadband Provider,2024-10,Wednesday,2
+EXP-001144,2024-10-30,Groceries,159.52,Upi,BigBasket,2024-10,Wednesday,2
+EXP-001057,2024-10-31,Shopping,96.63,Unknown,Amazon,2024-10,Thursday,3
+EXP-000769,2024-10-31,Shopping,152.56,Upi,Amazon,2024-10,Thursday,3
+EXP-001201,2024-10-31,Food,59.18,Upi,Cafe Coffee,2024-10,Thursday,3
+EXP-000236,2024-11-01,Education,473.05,Upi,Udemy,2024-11,Friday,4
+EXP-000026,2024-11-01,Entertainment,225.25,Wallet,Gaming Store,2024-11,Friday,4
+EXP-000389,2024-11-01,Rent,800.21,Upi,Housing Society,2024-11,Friday,4
+EXP-001253,2024-11-01,Food,67.17,Cash,Office Canteen,2024-11,Friday,4
+EXP-001448,2024-11-01,Rent,1408.13,Cash,Landlord Transfer,2024-11,Friday,4
+EXP-001245,2024-11-02,Travel,253.73,Upi,Uber,2024-11,Saturday,5
+EXP-000115,2024-11-02,Travel,113.82,Wallet,Uber,2024-11,Saturday,5
+EXP-000977,2024-11-02,Groceries,145.85,Upi,BigBasket,2024-11,Saturday,5
+EXP-000315,2024-11-03,Groceries,113.02,Cash,DMart,2024-11,Sunday,6
+EXP-001084,2024-11-04,Utilities,184.86,Upi,Water Supply,2024-11,Monday,0
+EXP-000793,2024-11-04,Groceries,123.18,Cash,Local Mart,2024-11,Monday,0
+EXP-000786,2024-11-04,Food,52.46,Cash,Cafe Coffee,2024-11,Monday,0
+EXP-000920,2024-11-05,Utilities,83.96,Netbanking,Electricity Board,2024-11,Tuesday,1
+EXP-001172,2024-11-05,Rent,1455.88,Upi,Property Manager,2024-11,Tuesday,1
+EXP-001440,2024-11-05,Utilities,128.22,Upi,Broadband Provider,2024-11,Tuesday,1
+EXP-001196,2024-11-06,Utilities,195.93,Upi,Electricity Board,2024-11,Wednesday,2
+EXP-000801,2024-11-06,Groceries,72.28,Wallet,BigBasket,2024-11,Wednesday,2
+EXP-000129,2024-11-06,Rent,1422.29,Upi,Property Manager,2024-11,Wednesday,2
+EXP-000309,2024-11-06,Travel,186.73,Wallet,Ola,2024-11,Wednesday,2
+EXP-001132,2024-11-06,Travel,292.74,Cash,Ola,2024-11,Wednesday,2
+EXP-000206,2024-11-06,Travel,311.11,Netbanking,Fuel Station,2024-11,Wednesday,2
+EXP-000456,2024-11-07,Shopping,264.4,Card,Local Store,2024-11,Thursday,3
+EXP-000116,2024-11-07,Food,78.65,Upi,Swiggy,2024-11,Thursday,3
+EXP-001033,2024-11-08,Entertainment,45.18,Upi,BookMyShow,2024-11,Friday,4
+EXP-001462,2024-11-08,Education,231.69,Cash,Coursera,2024-11,Friday,4
+EXP-001072,2024-11-09,Entertainment,180.82,Upi,Netflix,2024-11,Saturday,5
+EXP-000821,2024-11-09,Healthcare,80.86,Cash,Clinic,2024-11,Saturday,5
+EXP-000068,2024-11-10,Shopping,324.46,Upi,Flipkart,2024-11,Sunday,6
+EXP-000802,2024-11-11,Travel,309.12,Wallet,Fuel Station,2024-11,Monday,0
+EXP-000982,2024-11-11,Food,44.21,Cash,Office Canteen,2024-11,Monday,0
+EXP-001452,2024-11-11,Food,63.4,Upi,Zomato,2024-11,Monday,0
+EXP-000237,2024-11-12,Groceries,85.89,Upi,Local Mart,2024-11,Tuesday,1
+EXP-001307,2024-11-13,Food,59.21,Card,Zomato,2024-11,Wednesday,2
+EXP-000501,2024-11-14,Rent,1561.87,Upi,Housing Society,2024-11,Thursday,3
+EXP-001320,2024-11-14,Utilities,104.85,Upi,Broadband Provider,2024-11,Thursday,3
+EXP-001491,2024-11-14,Food,56.21,Wallet,Cafe Coffee,2024-11,Thursday,3
+EXP-000646,2024-11-15,Food,43.02,Netbanking,Cafe Coffee,2024-11,Friday,4
+EXP-000467,2024-11-15,Food,21.64,Upi,Office Canteen,2024-11,Friday,4
+EXP-000053,2024-11-15,Travel,170.2,Upi,Uber,2024-11,Friday,4
+EXP-000094,2024-11-15,Utilities,211.71,Upi,Water Supply,2024-11,Friday,4
+EXP-001000,2024-11-16,Entertainment,27.99,Card,BookMyShow,2024-11,Saturday,5
+EXP-000007,2024-11-16,Healthcare,240.71,Card,Diagnostic Lab,2024-11,Saturday,5
+EXP-000754,2024-11-16,Utilities,75.65,Upi,Water Supply,2024-11,Saturday,5
+EXP-001383,2024-11-17,Rent,1551.58,Netbanking,Landlord Transfer,2024-11,Sunday,6
+EXP-001373,2024-11-17,Entertainment,165.16,Upi,BookMyShow,2024-11,Sunday,6
+EXP-000555,2024-11-18,Others,47.87,Wallet,Gift Shop,2024-11,Monday,0
+EXP-001137,2024-11-18,Shopping,149.95,Card,Amazon,2024-11,Monday,0
+EXP-000871,2024-11-18,Entertainment,130.84,Unknown,Gaming Store,2024-11,Monday,0
+EXP-000162,2024-11-18,Groceries,64.56,Upi,DMart,2024-11,Monday,0
+EXP-000963,2024-11-19,Entertainment,35.9,Wallet,Gaming Store,2024-11,Tuesday,1
+EXP-000924,2024-11-19,Travel,212.56,Netbanking,IRCTC,2024-11,Tuesday,1
+EXP-001391,2024-11-19,Education,95.01,Netbanking,Training Center,2024-11,Tuesday,1
+EXP-001133,2024-11-20,Others,27.93,Upi,Gift Shop,2024-11,Wednesday,2
+EXP-000967,2024-11-20,Food,34.98,Card,Swiggy,2024-11,Wednesday,2
+EXP-000174,2024-11-20,Groceries,120.54,Upi,Reliance Fresh,2024-11,Wednesday,2
+EXP-000112,2024-11-20,Food,50.02,Netbanking,Swiggy,2024-11,Wednesday,2
+EXP-001031,2024-11-21,Groceries,57.1,Card,Local Mart,2024-11,Thursday,3
+EXP-001498,2024-11-21,Food,43.67,Upi,Swiggy,2024-11,Thursday,3
+EXP-000409,2024-11-22,Groceries,82.68,Upi,Local Mart,2024-11,Friday,4
+EXP-000122,2024-11-22,Food,27.71,Netbanking,Office Canteen,2024-11,Friday,4
+EXP-001381,2024-11-22,Food,28.32,Wallet,Zomato,2024-11,Friday,4
+EXP-000117,2024-11-22,Rent,1725.28,Netbanking,Landlord Transfer,2024-11,Friday,4
+EXP-001281,2024-11-23,Others,79.19,Cash,Misc Vendor,2024-11,Saturday,5
+EXP-001153,2024-11-23,Utilities,203.55,Upi,Electricity Board,2024-11,Saturday,5
+EXP-000211,2024-11-23,Education,116.18,Upi,Udemy,2024-11,Saturday,5
+EXP-001247,2024-11-24,Shopping,229.48,Card,Amazon,2024-11,Sunday,6
+EXP-000435,2024-11-24,Food,69.29,Card,Swiggy,2024-11,Sunday,6
+EXP-000630,2024-11-25,Rent,1711.35,Wallet,Housing Society,2024-11,Monday,0
+EXP-000198,2024-11-25,Others,69.42,Upi,Donation,2024-11,Monday,0
+EXP-000160,2024-11-25,Healthcare,338.07,Card,Diagnostic Lab,2024-11,Monday,0
+EXP-000595,2024-11-26,Others,113.74,Netbanking,Donation,2024-11,Tuesday,1
+EXP-001260,2024-11-27,Entertainment,75.45,Wallet,Netflix,2024-11,Wednesday,2
+EXP-000514,2024-11-28,Groceries,96.29,Upi,Local Mart,2024-11,Thursday,3
+EXP-000360,2024-11-29,Groceries,133.68,Card,BigBasket,2024-11,Friday,4
+EXP-000177,2024-11-29,Groceries,62.18,Upi,DMart,2024-11,Friday,4
+EXP-000220,2024-11-30,Groceries,187.94,Card,BigBasket,2024-11,Saturday,5
+EXP-001195,2024-11-30,Groceries,33.14,Card,BigBasket,2024-11,Saturday,5
+EXP-000323,2024-12-01,Travel,122.67,Card,Ola,2024-12,Sunday,6
+EXP-001393,2024-12-01,Food,58.58,Upi,Zomato,2024-12,Sunday,6
+EXP-001216,2024-12-01,Healthcare,360.07,Upi,Clinic,2024-12,Sunday,6
+EXP-001192,2024-12-02,Travel,254.85,Upi,Fuel Station,2024-12,Monday,0
+EXP-000452,2024-12-02,Food,63.3,Unknown,Zomato,2024-12,Monday,0
+EXP-001283,2024-12-02,Groceries,104.39,Card,DMart,2024-12,Monday,0
+EXP-000810,2024-12-03,Shopping,115.27,Card,Local Store,2024-12,Tuesday,1
+EXP-000903,2024-12-03,Healthcare,188.47,Card,Diagnostic Lab,2024-12,Tuesday,1
+EXP-001338,2024-12-04,Utilities,210.24,Upi,Water Supply,2024-12,Wednesday,2
+EXP-000042,2024-12-04,Groceries,122.88,Card,BigBasket,2024-12,Wednesday,2
+EXP-000954,2024-12-05,Groceries,131.86,Upi,BigBasket,2024-12,Thursday,3
+EXP-000439,2024-12-05,Rent,1344.58,Upi,Property Manager,2024-12,Thursday,3
+EXP-000813,2024-12-05,Groceries,32.9,Upi,BigBasket,2024-12,Thursday,3
+EXP-001082,2024-12-05,Healthcare,153.63,Card,Diagnostic Lab,2024-12,Thursday,3
+EXP-000731,2024-12-06,Education,273.59,Upi,Training Center,2024-12,Friday,4
+EXP-000395,2024-12-06,Shopping,122.86,Upi,Myntra,2024-12,Friday,4
+EXP-001375,2024-12-06,Utilities,171.35,Upi,Electricity Board,2024-12,Friday,4
+EXP-000539,2024-12-06,Education,526.42,Cash,Training Center,2024-12,Friday,4
+EXP-000344,2024-12-07,Travel,277.48,Upi,Uber,2024-12,Saturday,5
+EXP-000480,2024-12-07,Travel,312.61,Card,Ola,2024-12,Saturday,5
+EXP-000144,2024-12-07,Food,47.56,Upi,Cafe Coffee,2024-12,Saturday,5
+EXP-000051,2024-12-07,Utilities,56.92,Wallet,Water Supply,2024-12,Saturday,5
+EXP-001184,2024-12-07,Groceries,129.33,Wallet,BigBasket,2024-12,Saturday,5
+EXP-000653,2024-12-08,Travel,224.17,Wallet,Uber,2024-12,Sunday,6
+EXP-000973,2024-12-08,Utilities,108.83,Upi,Broadband Provider,2024-12,Sunday,6
+EXP-000453,2024-12-08,Education,463.83,Upi,Coursera,2024-12,Sunday,6
+EXP-000588,2024-12-09,Rent,1781.32,Netbanking,Housing Society,2024-12,Monday,0
+EXP-000294,2024-12-09,Entertainment,163.0,Card,Spotify,2024-12,Monday,0
+EXP-001329,2024-12-11,Groceries,79.2,Upi,BigBasket,2024-12,Wednesday,2
+EXP-001336,2024-12-12,Utilities,172.21,Card,Broadband Provider,2024-12,Thursday,3
+EXP-000990,2024-12-12,Travel,146.44,Cash,Uber,2024-12,Thursday,3
+EXP-000291,2024-12-12,Food,59.13,Netbanking,Office Canteen,2024-12,Thursday,3
+EXP-000543,2024-12-12,Entertainment,63.95,Card,BookMyShow,2024-12,Thursday,3
+EXP-000108,2024-12-12,Groceries,153.01,Upi,Local Mart,2024-12,Thursday,3
+EXP-000185,2024-12-13,Shopping,192.93,Netbanking,Flipkart,2024-12,Friday,4
+EXP-000086,2024-12-13,Utilities,148.17,Upi,Broadband Provider,2024-12,Friday,4
+EXP-001346,2024-12-13,Travel,150.73,Upi,IRCTC,2024-12,Friday,4
+EXP-000726,2024-12-14,Others,96.38,Card,Donation,2024-12,Saturday,5
+EXP-001086,2024-12-14,Shopping,300.36,Card,Myntra,2024-12,Saturday,5
+EXP-000664,2024-12-14,Education,646.06,Card,Udemy,2024-12,Saturday,5
+EXP-000673,2024-12-14,Healthcare,452.59,Upi,Apollo Pharmacy,2024-12,Saturday,5
+EXP-001123,2024-12-15,Food,46.23,Card,Office Canteen,2024-12,Sunday,6
+EXP-000199,2024-12-15,Others,38.57,Upi,Donation,2024-12,Sunday,6
+EXP-000510,2024-12-15,Entertainment,90.7,Card,Netflix,2024-12,Sunday,6
+EXP-000070,2024-12-15,Travel,198.23,Card,Ola,2024-12,Sunday,6
+EXP-000429,2024-12-16,Utilities,149.07,Upi,Broadband Provider,2024-12,Monday,0
+EXP-000310,2024-12-16,Groceries,87.57,Wallet,DMart,2024-12,Monday,0
+EXP-000930,2024-12-16,Shopping,86.3,Cash,Flipkart,2024-12,Monday,0
+EXP-000792,2024-12-16,Travel,138.79,Upi,Fuel Station,2024-12,Monday,0
+EXP-000012,2024-12-16,Shopping,109.51,Netbanking,Amazon,2024-12,Monday,0
+EXP-000239,2024-12-16,Entertainment,174.05,Upi,BookMyShow,2024-12,Monday,0
+EXP-001236,2024-12-16,Travel,100.43,Upi,Ola,2024-12,Monday,0
+EXP-001388,2024-12-17,Groceries,136.05,Card,Reliance Fresh,2024-12,Tuesday,1
+EXP-000076,2024-12-17,Education,268.21,Card,Book Store,2024-12,Tuesday,1
+EXP-000019,2024-12-17,Shopping,122.04,Upi,Flipkart,2024-12,Tuesday,1
+EXP-000475,2024-12-17,Shopping,227.12,Card,Flipkart,2024-12,Tuesday,1
+EXP-000799,2024-12-18,Groceries,92.95,Upi,BigBasket,2024-12,Wednesday,2
+EXP-000804,2024-12-18,Rent,1249.57,Netbanking,Landlord Transfer,2024-12,Wednesday,2
+EXP-000424,2024-12-18,Entertainment,135.04,Card,BookMyShow,2024-12,Wednesday,2
+EXP-001222,2024-12-19,Utilities,159.52,Card,Broadband Provider,2024-12,Thursday,3
+EXP-000228,2024-12-19,Rent,1831.65,Upi,Housing Society,2024-12,Thursday,3
+EXP-001364,2024-12-19,Food,69.46,Wallet,Office Canteen,2024-12,Thursday,3
+EXP-000023,2024-12-20,Rent,1702.44,Netbanking,Housing Society,2024-12,Friday,4
+EXP-000446,2024-12-20,Shopping,259.4,Upi,Local Store,2024-12,Friday,4
+EXP-000835,2024-12-20,Shopping,311.76,Card,Amazon,2024-12,Friday,4
+EXP-000610,2024-12-20,Rent,1318.8,Wallet,Property Manager,2024-12,Friday,4
+EXP-000762,2024-12-21,Travel,180.24,Wallet,IRCTC,2024-12,Saturday,5
+EXP-000587,2024-12-21,Education,215.9,Card,Training Center,2024-12,Saturday,5
+EXP-000263,2024-12-22,Food,24.02,Upi,Office Canteen,2024-12,Sunday,6
+EXP-000142,2024-12-22,Entertainment,126.03,Upi,Spotify,2024-12,Sunday,6
+EXP-000959,2024-12-23,Groceries,120.3,Upi,Reliance Fresh,2024-12,Monday,0
+EXP-001173,2024-12-23,Entertainment,120.15,Upi,Spotify,2024-12,Monday,0
+EXP-001331,2024-12-23,Healthcare,231.81,Upi,Apollo Pharmacy,2024-12,Monday,0
+EXP-000744,2024-12-24,Shopping,130.93,Upi,Local Store,2024-12,Tuesday,1
+EXP-000627,2024-12-24,Travel,145.57,Card,Ola,2024-12,Tuesday,1
+EXP-001477,2024-12-24,Groceries,33.63,Card,Reliance Fresh,2024-12,Tuesday,1
+EXP-000150,2024-12-24,Education,400.6,Netbanking,Coursera,2024-12,Tuesday,1
+EXP-000557,2024-12-24,Travel,295.81,Wallet,Ola,2024-12,Tuesday,1
+EXP-000770,2024-12-24,Travel,183.1,Card,Fuel Station,2024-12,Tuesday,1
+EXP-000415,2024-12-25,Food,49.14,Card,Office Canteen,2024-12,Wednesday,2
+EXP-001143,2024-12-25,Others,55.47,Upi,Gift Shop,2024-12,Wednesday,2
+EXP-000077,2024-12-25,Healthcare,86.41,Upi,Diagnostic Lab,2024-12,Wednesday,2
+EXP-000735,2024-12-26,Groceries,187.62,Upi,Local Mart,2024-12,Thursday,3
+EXP-001112,2024-12-27,Others,78.14,Netbanking,Gift Shop,2024-12,Friday,4
+EXP-000307,2024-12-27,Entertainment,226.04,Wallet,Spotify,2024-12,Friday,4
+EXP-001087,2024-12-27,Groceries,38.05,Card,Local Mart,2024-12,Friday,4
+EXP-001162,2024-12-28,Food,47.24,Cash,Office Canteen,2024-12,Saturday,5
+EXP-000015,2024-12-28,Education,576.99,Card,Coursera,2024-12,Saturday,5
+EXP-000062,2024-12-28,Rent,1519.79,Upi,Landlord Transfer,2024-12,Saturday,5
+EXP-000994,2024-12-29,Groceries,37.53,Cash,DMart,2024-12,Sunday,6
+EXP-001484,2024-12-29,Groceries,74.69,Card,Reliance Fresh,2024-12,Sunday,6
+EXP-000736,2024-12-30,Groceries,88.15,Wallet,Reliance Fresh,2024-12,Monday,0
+EXP-001062,2024-12-30,Groceries,70.46,Upi,BigBasket,2024-12,Monday,0
+EXP-000513,2024-12-31,Food,42.99,Cash,Zomato,2024-12,Tuesday,1
+EXP-000897,2024-12-31,Travel,331.39,Upi,IRCTC,2024-12,Tuesday,1
+EXP-001411,2025-01-01,Others,96.3,Card,Gift Shop,2025-01,Wednesday,2
+EXP-000210,2025-01-01,Others,84.15,Cash,Misc Vendor,2025-01,Wednesday,2
+EXP-000860,2025-01-01,Education,263.73,Netbanking,Udemy,2025-01,Wednesday,2
+EXP-000021,2025-01-02,Travel,317.61,Card,IRCTC,2025-01,Thursday,3
+EXP-001265,2025-01-02,Groceries,112.06,Upi,DMart,2025-01,Thursday,3
+EXP-000570,2025-01-02,Healthcare,251.58,Card,Clinic,2025-01,Thursday,3
+EXP-000066,2025-01-03,Entertainment,104.31,Card,Gaming Store,2025-01,Friday,4
+EXP-000690,2025-01-04,Entertainment,151.61,Upi,BookMyShow,2025-01,Saturday,5
+EXP-000738,2025-01-04,Shopping,333.05,Wallet,Amazon,2025-01,Saturday,5
+EXP-001058,2025-01-05,Others,75.52,Upi,Gift Shop,2025-01,Sunday,6
+EXP-000931,2025-01-06,Rent,870.06,Wallet,Landlord Transfer,2025-01,Monday,0
+EXP-000537,2025-01-06,Shopping,248.35,Netbanking,Amazon,2025-01,Monday,0
+EXP-000418,2025-01-06,Entertainment,85.18,Upi,Spotify,2025-01,Monday,0
+EXP-000172,2025-01-07,Others,90.64,Card,Donation,2025-01,Tuesday,1
+EXP-001380,2025-01-07,Utilities,94.82,Wallet,Broadband Provider,2025-01,Tuesday,1
+EXP-000002,2025-01-08,Food,67.28,Card,Zomato,2025-01,Wednesday,2
+EXP-001007,2025-01-08,Entertainment,185.41,Upi,BookMyShow,2025-01,Wednesday,2
+EXP-001203,2025-01-08,Food,12.75,Card,Cafe Coffee,2025-01,Wednesday,2
+EXP-000190,2025-01-09,Shopping,411.67,Cash,Local Store,2025-01,Thursday,3
+EXP-000416,2025-01-09,Unknown,145.65,Card,Local Mart,2025-01,Thursday,3
+EXP-001460,2025-01-10,Shopping,314.42,Card,Flipkart,2025-01,Friday,4
+EXP-001038,2025-01-10,Groceries,189.17,Wallet,DMart,2025-01,Friday,4
+EXP-000637,2025-01-11,Utilities,93.54,Netbanking,Electricity Board,2025-01,Saturday,5
+EXP-000492,2025-01-12,Others,64.04,Upi,Gift Shop,2025-01,Sunday,6
+EXP-000676,2025-01-13,Utilities,246.76,Wallet,Water Supply,2025-01,Monday,0
+EXP-000257,2025-01-13,Utilities,105.17,Wallet,Water Supply,2025-01,Monday,0
+EXP-001175,2025-01-13,Groceries,76.45,Upi,Local Mart,2025-01,Monday,0
+EXP-000768,2025-01-13,Education,579.19,Cash,Coursera,2025-01,Monday,0
+EXP-000422,2025-01-13,Groceries,91.3,Card,BigBasket,2025-01,Monday,0
+EXP-000192,2025-01-15,Utilities,215.15,Cash,Broadband Provider,2025-01,Wednesday,2
+EXP-000556,2025-01-15,Groceries,82.32,Card,Local Mart,2025-01,Wednesday,2
+EXP-001141,2025-01-15,Groceries,132.81,Upi,DMart,2025-01,Wednesday,2
+EXP-001200,2025-01-16,Food,29.9,Card,Swiggy,2025-01,Thursday,3
+EXP-000665,2025-01-16,Education,497.99,Upi,Book Store,2025-01,Thursday,3
+EXP-001473,2025-01-16,Shopping,242.98,Wallet,Flipkart,2025-01,Thursday,3
+EXP-000326,2025-01-17,Food,15.56,Upi,Swiggy,2025-01,Friday,4
+EXP-000256,2025-01-17,Food,38.71,Card,Office Canteen,2025-01,Friday,4
+EXP-000182,2025-01-18,Entertainment,219.95,Upi,Spotify,2025-01,Saturday,5
+EXP-000267,2025-01-18,Travel,42.94,Upi,IRCTC,2025-01,Saturday,5
+EXP-000151,2025-01-18,Entertainment,194.53,Card,Spotify,2025-01,Saturday,5
+EXP-001085,2025-01-18,Travel,208.83,Card,Uber,2025-01,Saturday,5
+EXP-001268,2025-01-20,Groceries,118.43,Card,Local Mart,2025-01,Monday,0
+EXP-000001,2025-01-21,Others,37.23,Cash,Donation,2025-01,Tuesday,1
+EXP-001474,2025-01-21,Food,33.2,Upi,Cafe Coffee,2025-01,Tuesday,1
+EXP-000890,2025-01-22,Others,49.67,Upi,Donation,2025-01,Wednesday,2
+EXP-001249,2025-01-22,Shopping,367.12,Card,Amazon,2025-01,Wednesday,2
+EXP-000207,2025-01-22,Education,382.12,Upi,Udemy,2025-01,Wednesday,2
+EXP-001482,2025-01-23,Utilities,118.77,Card,Water Supply,2025-01,Thursday,3
+EXP-000534,2025-01-23,Entertainment,181.96,Upi,Spotify,2025-01,Thursday,3
+EXP-000245,2025-01-23,Others,48.29,Cash,Petty Cash,2025-01,Thursday,3
+EXP-001110,2025-01-23,Education,470.25,Upi,Coursera,2025-01,Thursday,3
+EXP-001152,2025-01-23,Shopping,422.39,Upi,Amazon,2025-01,Thursday,3
+EXP-000506,2025-01-24,Education,646.02,Cash,Book Store,2025-01,Friday,4
+EXP-001017,2025-01-24,Others,30.47,Upi,Misc Vendor,2025-01,Friday,4
+EXP-001124,2025-01-24,Rent,1862.38,Card,Landlord Transfer,2025-01,Friday,4
+EXP-000709,2025-01-24,Food,45.77,Cash,Office Canteen,2025-01,Friday,4
+EXP-000044,2025-01-24,Groceries,179.6,Card,BigBasket,2025-01,Friday,4
+EXP-000942,2025-01-25,Rent,1605.65,Upi,Landlord Transfer,2025-01,Saturday,5
+EXP-001117,2025-01-25,Utilities,198.62,Wallet,Broadband Provider,2025-01,Saturday,5
+EXP-001454,2025-01-25,Travel,245.03,Wallet,Fuel Station,2025-01,Saturday,5
+EXP-000853,2025-01-25,Groceries,159.72,Upi,Reliance Fresh,2025-01,Saturday,5
+EXP-000758,2025-01-26,Entertainment,161.17,Upi,Gaming Store,2025-01,Sunday,6
+EXP-001301,2025-01-26,Utilities,191.73,Card,Broadband Provider,2025-01,Sunday,6
+EXP-001428,2025-01-26,Entertainment,173.6,Netbanking,Spotify,2025-01,Sunday,6
+EXP-000412,2025-01-27,Shopping,147.05,Card,Flipkart,2025-01,Monday,0
+EXP-000083,2025-01-27,Utilities,192.19,Upi,Electricity Board,2025-01,Monday,0
+EXP-000558,2025-01-27,Shopping,323.13,Card,Amazon,2025-01,Monday,0
+EXP-001055,2025-01-28,Rent,1723.28,Upi,Property Manager,2025-01,Tuesday,1
+EXP-001029,2025-01-28,Entertainment,154.88,Card,Spotify,2025-01,Tuesday,1
+EXP-000170,2025-01-28,Groceries,177.29,Card,DMart,2025-01,Tuesday,1
+EXP-000958,2025-01-29,Rent,948.31,Netbanking,Landlord Transfer,2025-01,Wednesday,2
+EXP-000133,2025-01-30,Travel,200.09,Card,IRCTC,2025-01,Thursday,3
+EXP-000765,2025-01-30,Groceries,60.91,Wallet,BigBasket,2025-01,Thursday,3
+EXP-000430,2025-01-30,Healthcare,386.61,Upi,Apollo Pharmacy,2025-01,Thursday,3
+EXP-000742,2025-02-01,Utilities,236.62,Card,Broadband Provider,2025-02,Saturday,5
+EXP-000755,2025-02-01,Groceries,110.63,Upi,Reliance Fresh,2025-02,Saturday,5
+EXP-000119,2025-02-01,Groceries,72.16,Cash,BigBasket,2025-02,Saturday,5
+EXP-000396,2025-02-02,Healthcare,324.26,Wallet,Apollo Pharmacy,2025-02,Sunday,6
+EXP-001005,2025-02-02,Food,59.99,Card,Office Canteen,2025-02,Sunday,6
+EXP-001309,2025-02-03,Travel,224.19,Cash,Ola,2025-02,Monday,0
+EXP-001220,2025-02-03,Utilities,155.74,Card,Broadband Provider,2025-02,Monday,0
+EXP-001442,2025-02-03,Healthcare,497.02,Upi,Diagnostic Lab,2025-02,Monday,0
+EXP-000482,2025-02-03,Food,62.13,Unknown,Office Canteen,2025-02,Monday,0
+EXP-001180,2025-02-04,Food,42.29,Card,Cafe Coffee,2025-02,Tuesday,1
+EXP-001456,2025-02-04,Shopping,356.26,Upi,Flipkart,2025-02,Tuesday,1
+EXP-000324,2025-02-04,Travel,333.48,Card,Fuel Station,2025-02,Tuesday,1
+EXP-000357,2025-02-04,Entertainment,203.72,Upi,Gaming Store,2025-02,Tuesday,1
+EXP-000111,2025-02-04,Education,374.11,Cash,Book Store,2025-02,Tuesday,1
+EXP-000417,2025-02-04,Healthcare,247.69,Card,Clinic,2025-02,Tuesday,1
+EXP-000723,2025-02-05,Healthcare,476.56,Upi,Apollo Pharmacy,2025-02,Wednesday,2
+EXP-000146,2025-02-05,Food,44.56,Cash,Zomato,2025-02,Wednesday,2
+EXP-001431,2025-02-06,Food,37.48,Cash,Zomato,2025-02,Thursday,3
+EXP-001227,2025-02-06,Healthcare,328.52,Upi,Clinic,2025-02,Thursday,3
+EXP-001218,2025-02-07,Food,20.05,Cash,Zomato,2025-02,Friday,4
+EXP-001264,2025-02-07,Travel,272.59,Card,Ola,2025-02,Friday,4
+EXP-001130,2025-02-07,Travel,114.49,Upi,IRCTC,2025-02,Friday,4
+EXP-000740,2025-02-07,Groceries,151.24,Upi,Local Mart,2025-02,Friday,4
+EXP-000376,2025-02-08,Groceries,135.05,Upi,Local Mart,2025-02,Saturday,5
+EXP-000187,2025-02-08,Rent,1810.56,Upi,Property Manager,2025-02,Saturday,5
+EXP-000038,2025-02-08,Education,307.51,Card,Book Store,2025-02,Saturday,5
+EXP-000703,2025-02-08,Shopping,229.08,Card,Myntra,2025-02,Saturday,5
+EXP-000406,2025-02-08,Rent,1409.63,Cash,Property Manager,2025-02,Saturday,5
+EXP-001298,2025-02-08,Food,49.4,Card,Cafe Coffee,2025-02,Saturday,5
+EXP-001237,2025-02-08,Shopping,140.1,Wallet,Flipkart,2025-02,Saturday,5
+EXP-001384,2025-02-09,Travel,220.29,Card,Fuel Station,2025-02,Sunday,6
+EXP-000663,2025-02-10,Food,47.22,Card,Cafe Coffee,2025-02,Monday,0
+EXP-000838,2025-02-10,Healthcare,357.35,Card,Diagnostic Lab,2025-02,Monday,0
+EXP-000662,2025-02-12,Food,37.88,Upi,Zomato,2025-02,Wednesday,2
+EXP-000308,2025-02-12,Entertainment,216.12,Netbanking,BookMyShow,2025-02,Wednesday,2
+EXP-000970,2025-02-12,Food,52.12,Card,Cafe Coffee,2025-02,Wednesday,2
+EXP-000048,2025-02-12,Shopping,247.07,Upi,Flipkart,2025-02,Wednesday,2
+EXP-000606,2025-02-12,Healthcare,391.6,Netbanking,Clinic,2025-02,Wednesday,2
+EXP-000733,2025-02-13,Travel,155.96,Card,IRCTC,2025-02,Thursday,3
+EXP-000351,2025-02-13,Groceries,127.68,Upi,Reliance Fresh,2025-02,Thursday,3
+EXP-000852,2025-02-13,Groceries,45.4,Upi,DMart,2025-02,Thursday,3
+EXP-001417,2025-02-14,Food,55.87,Card,Cafe Coffee,2025-02,Friday,4
+EXP-000487,2025-02-14,Groceries,146.59,Upi,Local Mart,2025-02,Friday,4
+EXP-000107,2025-02-14,Food,35.66,Upi,Swiggy,2025-02,Friday,4
+EXP-001401,2025-02-14,Education,246.88,Card,Book Store,2025-02,Friday,4
+EXP-001226,2025-02-14,Travel,181.59,Upi,Uber,2025-02,Friday,4
+EXP-000807,2025-02-15,Travel,323.4,Upi,Ola,2025-02,Saturday,5
+EXP-001025,2025-02-16,Food,72.03,Upi,Office Canteen,2025-02,Sunday,6
+EXP-000275,2025-02-16,Utilities,163.9,Card,Electricity Board,2025-02,Sunday,6
+EXP-000067,2025-02-16,Shopping,234.6,Upi,Myntra,2025-02,Sunday,6
+EXP-000999,2025-02-16,Entertainment,175.0,Card,BookMyShow,2025-02,Sunday,6
+EXP-000301,2025-02-16,Shopping,279.38,Upi,Myntra,2025-02,Sunday,6
+EXP-000126,2025-02-17,Food,56.23,Netbanking,Swiggy,2025-02,Monday,0
+EXP-001191,2025-02-17,Food,57.57,Upi,Office Canteen,2025-02,Monday,0
+EXP-001105,2025-02-17,Food,78.49,Card,Zomato,2025-02,Monday,0
+EXP-000222,2025-02-17,Utilities,184.47,Upi,Water Supply,2025-02,Monday,0
+EXP-000295,2025-02-17,Food,34.45,Upi,Swiggy,2025-02,Monday,0
+EXP-000489,2025-02-17,Food,45.39,Cash,Office Canteen,2025-02,Monday,0
+EXP-000700,2025-02-18,Travel,142.65,Upi,Uber,2025-02,Tuesday,1
+EXP-000224,2025-02-18,Food,46.34,Upi,Office Canteen,2025-02,Tuesday,1
+EXP-001213,2025-02-18,Utilities,209.03,Upi,Broadband Provider,2025-02,Tuesday,1
+EXP-001040,2025-02-19,Education,439.0,Card,Training Center,2025-02,Wednesday,2
+EXP-000278,2025-02-20,Education,419.01,Cash,Book Store,2025-02,Thursday,3
+EXP-000249,2025-02-20,Rent,833.62,Upi,Landlord Transfer,2025-02,Thursday,3
+EXP-000778,2025-02-21,Others,77.35,Upi,Petty Cash,2025-02,Friday,4
+EXP-000399,2025-02-22,Others,82.45,Card,Petty Cash,2025-02,Saturday,5
+EXP-001445,2025-02-22,Groceries,168.2,Netbanking,DMart,2025-02,Saturday,5
+EXP-000025,2025-02-22,Healthcare,305.13,Wallet,Diagnostic Lab,2025-02,Saturday,5
+EXP-000621,2025-02-23,Travel,233.64,Card,Fuel Station,2025-02,Sunday,6
+EXP-000364,2025-02-23,Rent,1234.63,Card,Landlord Transfer,2025-02,Sunday,6
+EXP-001119,2025-02-23,Healthcare,156.66,Cash,Clinic,2025-02,Sunday,6
+EXP-000638,2025-02-23,Groceries,50.81,Netbanking,DMart,2025-02,Sunday,6
+EXP-000031,2025-02-24,Groceries,170.35,Cash,DMart,2025-02,Monday,0
+EXP-001291,2025-02-24,Utilities,163.09,Card,Broadband Provider,2025-02,Monday,0
+EXP-001019,2025-02-24,Shopping,393.15,Upi,Myntra,2025-02,Monday,0
+EXP-001467,2025-02-25,Travel,200.08,Cash,Uber,2025-02,Tuesday,1
+EXP-000521,2025-02-26,Rent,1080.0,Card,Landlord Transfer,2025-02,Wednesday,2
+EXP-000582,2025-02-26,Unknown,74.93,Upi,Swiggy,2025-02,Wednesday,2
+EXP-001210,2025-02-27,Shopping,170.56,Netbanking,Local Store,2025-02,Thursday,3
+EXP-000749,2025-02-27,Entertainment,154.36,Netbanking,Gaming Store,2025-02,Thursday,3
+EXP-000333,2025-02-27,Utilities,137.54,Upi,Broadband Provider,2025-02,Thursday,3
+EXP-000483,2025-02-28,Rent,1391.54,Upi,Housing Society,2025-02,Friday,4
+EXP-000003,2025-02-28,Entertainment,169.84,Card,Spotify,2025-02,Friday,4
+EXP-000938,2025-02-28,Others,51.67,Upi,Gift Shop,2025-02,Friday,4
+EXP-000380,2025-02-28,Food,21.67,Upi,Cafe Coffee,2025-02,Friday,4
+EXP-000460,2025-03-01,Education,470.34,Wallet,Coursera,2025-03,Saturday,5
+EXP-000284,2025-03-01,Groceries,91.34,Upi,Reliance Fresh,2025-03,Saturday,5
+EXP-000138,2025-03-03,Others,81.55,Upi,Misc Vendor,2025-03,Monday,0
+EXP-001294,2025-03-03,Groceries,119.84,Wallet,Reliance Fresh,2025-03,Monday,0
+EXP-001382,2025-03-03,Food,50.93,Netbanking,Office Canteen,2025-03,Monday,0
+EXP-000327,2025-03-04,Others,69.07,Cash,Petty Cash,2025-03,Tuesday,1
+EXP-000238,2025-03-06,Rent,1840.17,Upi,Landlord Transfer,2025-03,Thursday,3
+EXP-001399,2025-03-06,Education,308.95,Card,Udemy,2025-03,Thursday,3
+EXP-000014,2025-03-07,Rent,1823.56,Card,Housing Society,2025-03,Friday,4
+EXP-001208,2025-03-08,Groceries,157.21,Card,Local Mart,2025-03,Saturday,5
+EXP-001372,2025-03-09,Entertainment,61.57,Card,BookMyShow,2025-03,Sunday,6
+EXP-000071,2025-03-09,Travel,321.75,Upi,Ola,2025-03,Sunday,6
+EXP-000743,2025-03-09,Utilities,137.53,Card,Electricity Board,2025-03,Sunday,6
+EXP-000741,2025-03-10,Groceries,185.5,Card,Local Mart,2025-03,Monday,0
+EXP-000018,2025-03-10,Food,73.52,Upi,Swiggy,2025-03,Monday,0
+EXP-000590,2025-03-10,Food,55.5,Upi,Cafe Coffee,2025-03,Monday,0
+EXP-000425,2025-03-10,Utilities,128.8,Card,Electricity Board,2025-03,Monday,0
+EXP-000149,2025-03-10,Groceries,97.21,Card,Local Mart,2025-03,Monday,0
+EXP-000720,2025-03-10,Groceries,106.38,Netbanking,Reliance Fresh,2025-03,Monday,0
+EXP-000976,2025-03-11,Travel,181.01,Wallet,Ola,2025-03,Tuesday,1
+EXP-000244,2025-03-12,Shopping,187.39,Upi,Myntra,2025-03,Wednesday,2
+EXP-000464,2025-03-12,Groceries,76.25,Cash,DMart,2025-03,Wednesday,2
+EXP-000644,2025-03-12,Travel,238.78,Wallet,Uber,2025-03,Wednesday,2
+EXP-001258,2025-03-13,Shopping,98.56,Card,Local Store,2025-03,Thursday,3
+EXP-000827,2025-03-13,Groceries,100.45,Upi,Local Mart,2025-03,Thursday,3
+EXP-001061,2025-03-13,Groceries,83.12,Upi,DMart,2025-03,Thursday,3
+EXP-000561,2025-03-13,Groceries,113.32,Upi,BigBasket,2025-03,Thursday,3
+EXP-001339,2025-03-13,Travel,232.63,Wallet,Uber,2025-03,Thursday,3
+EXP-001037,2025-03-14,Groceries,135.88,Wallet,Reliance Fresh,2025-03,Friday,4
+EXP-001310,2025-03-14,Rent,1445.68,Netbanking,Landlord Transfer,2025-03,Friday,4
+EXP-001250,2025-03-14,Others,39.48,Upi,Gift Shop,2025-03,Friday,4
+EXP-000951,2025-03-15,Food,38.29,Card,Zomato,2025-03,Saturday,5
+EXP-001370,2025-03-15,Utilities,212.78,Upi,Electricity Board,2025-03,Saturday,5
+EXP-000289,2025-03-15,Utilities,163.02,Card,Water Supply,2025-03,Saturday,5
+EXP-001485,2025-03-15,Food,65.57,Upi,Zomato,2025-03,Saturday,5
+EXP-001464,2025-03-16,Travel,186.63,Upi,IRCTC,2025-03,Sunday,6
+EXP-000669,2025-03-16,Rent,1585.3,Upi,Landlord Transfer,2025-03,Sunday,6
+EXP-001014,2025-03-16,Food,48.58,Upi,Cafe Coffee,2025-03,Sunday,6
+EXP-001459,2025-03-17,Entertainment,87.37,Upi,Spotify,2025-03,Monday,0
+EXP-000840,2025-03-17,Others,16.21,Upi,Petty Cash,2025-03,Monday,0
+EXP-000163,2025-03-17,Groceries,105.84,Upi,Reliance Fresh,2025-03,Monday,0
+EXP-000655,2025-03-19,Rent,1166.27,Upi,Housing Society,2025-03,Wednesday,2
+EXP-000647,2025-03-19,Food,37.64,Upi,Cafe Coffee,2025-03,Wednesday,2
+EXP-001379,2025-03-19,Utilities,54.15,Upi,Water Supply,2025-03,Wednesday,2
+EXP-001472,2025-03-19,Food,52.97,Card,Office Canteen,2025-03,Wednesday,2
+EXP-001340,2025-03-20,Entertainment,155.16,Upi,Netflix,2025-03,Thursday,3
+EXP-001106,2025-03-20,Utilities,74.17,Upi,Water Supply,2025-03,Thursday,3
+EXP-001099,2025-03-21,Others,67.57,Wallet,Gift Shop,2025-03,Friday,4
+EXP-000650,2025-03-21,Food,53.27,Card,Office Canteen,2025-03,Friday,4
+EXP-001013,2025-03-21,Groceries,75.75,Upi,DMart,2025-03,Friday,4
+EXP-001094,2025-03-22,Food,28.52,Upi,Swiggy,2025-03,Saturday,5
+EXP-001486,2025-03-22,Food,74.01,Wallet,Cafe Coffee,2025-03,Saturday,5
+EXP-000545,2025-03-22,Shopping,241.12,Upi,Flipkart,2025-03,Saturday,5
+EXP-000784,2025-03-22,Entertainment,158.87,Upi,Gaming Store,2025-03,Saturday,5
+EXP-000092,2025-03-22,Travel,174.03,Card,Fuel Station,2025-03,Saturday,5
+EXP-000533,2025-03-23,Others,114.04,Unknown,Petty Cash,2025-03,Sunday,6
+EXP-001352,2025-03-23,Others,70.13,Upi,Misc Vendor,2025-03,Sunday,6
+EXP-000894,2025-03-24,Healthcare,145.16,Upi,Diagnostic Lab,2025-03,Monday,0
+EXP-001078,2025-03-25,Groceries,155.8,Card,Reliance Fresh,2025-03,Tuesday,1
+EXP-000949,2025-03-26,Groceries,38.65,Upi,BigBasket,2025-03,Wednesday,2
+EXP-000848,2025-03-26,Others,100.91,Upi,Misc Vendor,2025-03,Wednesday,2
+EXP-000137,2025-03-26,Education,511.26,Cash,Training Center,2025-03,Wednesday,2
+EXP-000844,2025-03-27,Education,146.51,Card,Udemy,2025-03,Thursday,3
+EXP-000313,2025-03-27,Unknown,214.12,Upi,Water Supply,2025-03,Thursday,3
+EXP-001300,2025-03-27,Others,55.55,Upi,Misc Vendor,2025-03,Thursday,3
+EXP-001356,2025-03-27,Utilities,221.19,Card,Electricity Board,2025-03,Thursday,3
+EXP-000886,2025-03-27,Groceries,102.92,Netbanking,Local Mart,2025-03,Thursday,3
+EXP-001317,2025-03-28,Groceries,48.67,Upi,BigBasket,2025-03,Friday,4
+EXP-001238,2025-03-28,Groceries,182.3,Card,BigBasket,2025-03,Friday,4
+EXP-001170,2025-03-28,Shopping,284.57,Netbanking,Flipkart,2025-03,Friday,4
+EXP-000470,2025-03-28,Shopping,273.48,Upi,Myntra,2025-03,Friday,4
+EXP-001090,2025-03-29,Utilities,51.26,Upi,Water Supply,2025-03,Saturday,5
+EXP-000830,2025-03-29,Others,83.98,Card,Petty Cash,2025-03,Saturday,5
+EXP-000074,2025-03-29,Shopping,399.73,Card,Amazon,2025-03,Saturday,5
+EXP-001392,2025-03-29,Food,63.24,Upi,Swiggy,2025-03,Saturday,5
+EXP-000565,2025-03-30,Travel,216.87,Card,Ola,2025-03,Sunday,6
+EXP-001092,2025-03-30,Shopping,373.33,Upi,Flipkart,2025-03,Sunday,6
+EXP-001036,2025-03-30,Groceries,118.18,Netbanking,Local Mart,2025-03,Sunday,6
+EXP-000381,2025-03-31,Groceries,117.49,Upi,Reliance Fresh,2025-03,Monday,0
+EXP-000575,2025-03-31,Groceries,149.94,Upi,BigBasket,2025-03,Monday,0
+EXP-000264,2025-03-31,Groceries,150.25,Upi,Local Mart,2025-03,Monday,0
+EXP-000888,2025-04-03,Food,49.55,Upi,Office Canteen,2025-04,Thursday,3
+EXP-000548,2025-04-03,Education,404.52,Upi,Udemy,2025-04,Thursday,3
+EXP-000620,2025-04-03,Entertainment,117.4,Upi,BookMyShow,2025-04,Thursday,3
+EXP-000611,2025-04-04,Travel,71.6,Card,Fuel Station,2025-04,Friday,4
+EXP-000756,2025-04-04,Food,65.56,Wallet,Zomato,2025-04,Friday,4
+EXP-001108,2025-04-05,Food,51.2,Upi,Office Canteen,2025-04,Saturday,5
+EXP-000809,2025-04-05,Travel,139.03,Upi,Fuel Station,2025-04,Saturday,5
+EXP-000842,2025-04-05,Unknown,299.2,Wallet,Local Store,2025-04,Saturday,5
+EXP-000374,2025-04-05,Rent,1212.93,Upi,Housing Society,2025-04,Saturday,5
+EXP-000981,2025-04-05,Utilities,132.14,Upi,Broadband Provider,2025-04,Saturday,5
+EXP-000285,2025-04-06,Food,59.82,Upi,Swiggy,2025-04,Sunday,6
+EXP-001311,2025-04-06,Travel,221.75,Cash,IRCTC,2025-04,Sunday,6
+EXP-001234,2025-04-06,Rent,1450.95,Upi,Property Manager,2025-04,Sunday,6
+EXP-000243,2025-04-06,Healthcare,261.1,Cash,Diagnostic Lab,2025-04,Sunday,6
+EXP-000079,2025-04-06,Groceries,169.43,Card,BigBasket,2025-04,Sunday,6
+EXP-000727,2025-04-08,Entertainment,42.37,Upi,BookMyShow,2025-04,Tuesday,1
+EXP-000123,2025-04-08,Food,50.53,Card,Cafe Coffee,2025-04,Tuesday,1
+EXP-000317,2025-04-09,Healthcare,122.14,Card,Diagnostic Lab,2025-04,Wednesday,2
+EXP-000783,2025-04-10,Groceries,107.74,Upi,DMart,2025-04,Thursday,3
+EXP-001465,2025-04-10,Education,311.65,Upi,Training Center,2025-04,Thursday,3
+EXP-000096,2025-04-11,Food,70.03,Upi,Cafe Coffee,2025-04,Friday,4
+EXP-000491,2025-04-12,Healthcare,452.08,Upi,Diagnostic Lab,2025-04,Saturday,5
+EXP-001490,2025-04-12,Food,28.55,Upi,Office Canteen,2025-04,Saturday,5
+EXP-000330,2025-04-13,Shopping,199.95,Upi,Flipkart,2025-04,Sunday,6
+EXP-000602,2025-04-13,Entertainment,53.03,Cash,Gaming Store,2025-04,Sunday,6
+EXP-000955,2025-04-13,Shopping,261.03,Card,Local Store,2025-04,Sunday,6
+EXP-000165,2025-04-14,Food,53.99,Upi,Cafe Coffee,2025-04,Monday,0
+EXP-000060,2025-04-15,Groceries,154.27,Card,Reliance Fresh,2025-04,Tuesday,1
+EXP-000303,2025-04-15,Food,43.67,Card,Zomato,2025-04,Tuesday,1
+EXP-000857,2025-04-16,Groceries,79.19,Wallet,Local Mart,2025-04,Wednesday,2
+EXP-000820,2025-04-17,Groceries,170.01,Card,Reliance Fresh,2025-04,Thursday,3
+EXP-000095,2025-04-17,Food,74.37,Upi,Zomato,2025-04,Thursday,3
+EXP-000502,2025-04-17,Rent,1642.31,Upi,Housing Society,2025-04,Thursday,3
+EXP-001436,2025-04-18,Groceries,63.04,Upi,BigBasket,2025-04,Friday,4
+EXP-000524,2025-04-18,Food,29.4,Upi,Office Canteen,2025-04,Friday,4
+EXP-001139,2025-04-19,Travel,258.82,Upi,Uber,2025-04,Saturday,5
+EXP-001470,2025-04-19,Food,49.92,Upi,Swiggy,2025-04,Saturday,5
+EXP-001414,2025-04-19,Groceries,95.06,Upi,Local Mart,2025-04,Saturday,5
+EXP-000184,2025-04-19,Healthcare,439.66,Upi,Diagnostic Lab,2025-04,Saturday,5
+EXP-001458,2025-04-20,Others,65.23,Upi,Misc Vendor,2025-04,Sunday,6
+EXP-001003,2025-04-21,Groceries,103.17,Wallet,Local Mart,2025-04,Monday,0
+EXP-001424,2025-04-21,Food,23.3,Upi,Cafe Coffee,2025-04,Monday,0
+EXP-000806,2025-04-21,Food,57.69,Upi,Cafe Coffee,2025-04,Monday,0
+EXP-000678,2025-04-21,Food,61.89,Upi,Zomato,2025-04,Monday,0
+EXP-000980,2025-04-22,Utilities,107.7,Upi,Water Supply,2025-04,Tuesday,1
+EXP-001350,2025-04-22,Utilities,105.8,Card,Electricity Board,2025-04,Tuesday,1
+EXP-001266,2025-04-22,Shopping,228.22,Cash,Amazon,2025-04,Tuesday,1
+EXP-001286,2025-04-23,Unknown,400.78,Card,Diagnostic Lab,2025-04,Wednesday,2
+EXP-000966,2025-04-24,Utilities,136.99,Upi,Water Supply,2025-04,Thursday,3
+EXP-000459,2025-04-24,Utilities,207.67,Upi,Electricity Board,2025-04,Thursday,3
+EXP-000358,2025-04-24,Rent,1539.08,Card,Property Manager,2025-04,Thursday,3
+EXP-000494,2025-04-24,Groceries,35.55,Upi,DMart,2025-04,Thursday,3
+EXP-000064,2025-04-25,Groceries,155.36,Cash,Reliance Fresh,2025-04,Friday,4
+EXP-000985,2025-04-25,Travel,157.67,Wallet,IRCTC,2025-04,Friday,4
+EXP-000037,2025-04-25,Travel,250.59,Wallet,Fuel Station,2025-04,Friday,4
+EXP-000528,2025-04-25,Travel,187.99,Wallet,IRCTC,2025-04,Friday,4
+EXP-001447,2025-04-26,Utilities,176.02,Cash,Broadband Provider,2025-04,Saturday,5
+EXP-001171,2025-04-26,Food,43.9,Card,Cafe Coffee,2025-04,Saturday,5
+EXP-001358,2025-04-26,Shopping,421.34,Unknown,Local Store,2025-04,Saturday,5
+EXP-000732,2025-04-26,Rent,1735.28,Card,Landlord Transfer,2025-04,Saturday,5
+EXP-000626,2025-04-26,Rent,1360.06,Card,Housing Society,2025-04,Saturday,5
+EXP-000649,2025-04-27,Utilities,243.18,Card,Electricity Board,2025-04,Sunday,6
+EXP-001239,2025-04-27,Utilities,210.01,Upi,Broadband Provider,2025-04,Sunday,6
+EXP-000863,2025-04-27,Groceries,137.21,Upi,Reliance Fresh,2025-04,Sunday,6
+EXP-000209,2025-04-28,Food,41.16,Card,Zomato,2025-04,Monday,0
+EXP-000940,2025-04-28,Groceries,135.27,Card,Local Mart,2025-04,Monday,0
+EXP-000161,2025-04-28,Entertainment,229.76,Card,BookMyShow,2025-04,Monday,0
+EXP-000573,2025-04-29,Others,37.66,Upi,Donation,2025-04,Tuesday,1
+EXP-000705,2025-04-29,Shopping,119.72,Upi,Myntra,2025-04,Tuesday,1
+EXP-000100,2025-04-29,Utilities,107.21,Card,Water Supply,2025-04,Tuesday,1
+EXP-000750,2025-04-30,Healthcare,350.65,Card,Clinic,2025-04,Wednesday,2
+EXP-001009,2025-04-30,Groceries,152.63,Card,DMart,2025-04,Wednesday,2
+EXP-001142,2025-05-01,Entertainment,156.34,Card,Netflix,2025-05,Thursday,3
+EXP-000759,2025-05-01,Groceries,142.58,Cash,DMart,2025-05,Thursday,3
+EXP-000234,2025-05-02,Healthcare,490.72,Wallet,Apollo Pharmacy,2025-05,Friday,4
+EXP-001223,2025-05-02,Entertainment,131.34,Cash,Spotify,2025-05,Friday,4
+EXP-000024,2025-05-03,Groceries,157.3,Cash,Reliance Fresh,2025-05,Saturday,5
+EXP-000135,2025-05-03,Rent,1569.92,Upi,Landlord Transfer,2025-05,Saturday,5
+EXP-000828,2025-05-03,Travel,154.62,Netbanking,Fuel Station,2025-05,Saturday,5
+EXP-001334,2025-05-04,Shopping,157.13,Netbanking,Myntra,2025-05,Sunday,6
+EXP-000511,2025-05-04,Rent,1701.75,Upi,Property Manager,2025-05,Sunday,6
+EXP-000843,2025-05-04,Entertainment,140.4,Upi,Spotify,2025-05,Sunday,6
+EXP-001074,2025-05-05,Healthcare,330.95,Card,Apollo Pharmacy,2025-05,Monday,0
+EXP-000948,2025-05-05,Travel,186.23,Upi,Ola,2025-05,Monday,0
+EXP-000434,2025-05-05,Food,30.14,Cash,Zomato,2025-05,Monday,0
+EXP-000218,2025-05-05,Travel,97.74,Upi,Fuel Station,2025-05,Monday,0
+EXP-000636,2025-05-06,Travel,254.17,Upi,Ola,2025-05,Tuesday,1
+EXP-000895,2025-05-06,Food,79.07,Upi,Zomato,2025-05,Tuesday,1
+EXP-000297,2025-05-06,Shopping,166.15,Upi,Flipkart,2025-05,Tuesday,1
+EXP-000685,2025-05-07,Food,58.98,Upi,Zomato,2025-05,Wednesday,2
+EXP-000714,2025-05-07,Groceries,88.67,Upi,Local Mart,2025-05,Wednesday,2
+EXP-001027,2025-05-07,Groceries,150.28,Upi,BigBasket,2025-05,Wednesday,2
+EXP-000909,2025-05-07,Utilities,205.87,Wallet,Electricity Board,2025-05,Wednesday,2
+EXP-000907,2025-05-07,Entertainment,86.65,Card,Gaming Store,2025-05,Wednesday,2
+EXP-000989,2025-05-08,Travel,213.06,Upi,Uber,2025-05,Thursday,3
+EXP-000734,2025-05-08,Healthcare,332.12,Cash,Diagnostic Lab,2025-05,Thursday,3
+EXP-001386,2025-05-08,Utilities,209.41,Card,Broadband Provider,2025-05,Thursday,3
+EXP-000197,2025-05-09,Utilities,119.78,Upi,Water Supply,2025-05,Friday,4
+EXP-000474,2025-05-09,Utilities,108.34,Card,Broadband Provider,2025-05,Friday,4
+EXP-000106,2025-05-09,Food,55.87,Cash,Zomato,2025-05,Friday,4
+EXP-001287,2025-05-10,Groceries,118.84,Cash,Local Mart,2025-05,Saturday,5
+EXP-000717,2025-05-10,Groceries,139.67,Upi,Reliance Fresh,2025-05,Saturday,5
+EXP-001096,2025-05-11,Groceries,81.22,Card,Local Mart,2025-05,Sunday,6
+EXP-000814,2025-05-11,Food,69.33,Card,Office Canteen,2025-05,Sunday,6
+EXP-000171,2025-05-11,Shopping,356.47,Upi,Flipkart,2025-05,Sunday,6
+EXP-000752,2025-05-11,Travel,158.08,Card,Uber,2025-05,Sunday,6
+EXP-000971,2025-05-11,Utilities,246.76,Cash,Water Supply,2025-05,Sunday,6
+EXP-000836,2025-05-12,Food,60.06,Card,Cafe Coffee,2025-05,Monday,0
+EXP-000875,2025-05-13,Food,23.53,Card,Zomato,2025-05,Tuesday,1
+EXP-001406,2025-05-15,Food,20.44,Netbanking,Cafe Coffee,2025-05,Thursday,3
+EXP-000697,2025-05-16,Healthcare,420.61,Card,Clinic,2025-05,Friday,4
+EXP-000219,2025-05-16,Entertainment,162.53,Cash,BookMyShow,2025-05,Friday,4
+EXP-000901,2025-05-16,Groceries,62.93,Upi,Reliance Fresh,2025-05,Friday,4
+EXP-000992,2025-05-16,Food,42.38,Wallet,Swiggy,2025-05,Friday,4
+EXP-001446,2025-05-16,Rent,1891.53,Netbanking,Housing Society,2025-05,Friday,4
+EXP-000136,2025-05-17,Education,457.81,Upi,Book Store,2025-05,Saturday,5
+EXP-001064,2025-05-17,Travel,170.69,Netbanking,Fuel Station,2025-05,Saturday,5
+EXP-000512,2025-05-17,Food,52.86,Card,Cafe Coffee,2025-05,Saturday,5
+EXP-000862,2025-05-17,Shopping,249.85,Upi,Flipkart,2025-05,Saturday,5
+EXP-001217,2025-05-18,Travel,67.71,Card,IRCTC,2025-05,Sunday,6
+EXP-000277,2025-05-18,Food,44.66,Card,Cafe Coffee,2025-05,Sunday,6
+EXP-000384,2025-05-19,Rent,816.96,Card,Housing Society,2025-05,Monday,0
+EXP-000101,2025-05-20,Utilities,189.99,Card,Broadband Provider,2025-05,Tuesday,1
+EXP-001059,2025-05-20,Travel,158.3,Upi,Uber,2025-05,Tuesday,1
+EXP-000704,2025-05-20,Groceries,155.38,Upi,DMart,2025-05,Tuesday,1
+EXP-000227,2025-05-21,Shopping,111.94,Card,Myntra,2025-05,Wednesday,2
+EXP-000368,2025-05-22,Others,106.79,Card,Gift Shop,2025-05,Thursday,3
+EXP-001385,2025-05-22,Shopping,300.89,Card,Flipkart,2025-05,Thursday,3
+EXP-001344,2025-05-23,Groceries,142.92,Card,Local Mart,2025-05,Friday,4
+EXP-001324,2025-05-25,Rent,919.96,Netbanking,Housing Society,2025-05,Sunday,6
+EXP-000450,2025-05-25,Shopping,313.64,Wallet,Myntra,2025-05,Sunday,6
+EXP-001421,2025-05-25,Food,78.1,Upi,Cafe Coffee,2025-05,Sunday,6
+EXP-000093,2025-05-26,Rent,1219.69,Upi,Landlord Transfer,2025-05,Monday,0
+EXP-000052,2025-05-27,Others,89.3,Upi,Gift Shop,2025-05,Tuesday,1
+EXP-001244,2025-05-27,Food,51.73,Netbanking,Cafe Coffee,2025-05,Tuesday,1
+EXP-001420,2025-05-28,Groceries,169.58,Card,BigBasket,2025-05,Wednesday,2
+EXP-001049,2025-05-28,Food,60.86,Card,Office Canteen,2025-05,Wednesday,2
+EXP-000261,2025-05-28,Groceries,96.79,Upi,Reliance Fresh,2025-05,Wednesday,2
+EXP-000605,2025-05-28,Travel,62.81,Netbanking,IRCTC,2025-05,Wednesday,2
+EXP-000911,2025-05-28,Education,353.98,Wallet,Book Store,2025-05,Wednesday,2
+EXP-000729,2025-05-28,Groceries,24.35,Wallet,BigBasket,2025-05,Wednesday,2
+EXP-000950,2025-05-29,Rent,1228.27,Card,Landlord Transfer,2025-05,Thursday,3
+EXP-000118,2025-05-29,Shopping,141.59,Netbanking,Amazon,2025-05,Thursday,3
+EXP-000618,2025-05-29,Shopping,411.08,Upi,Myntra,2025-05,Thursday,3
+EXP-000564,2025-05-30,Others,56.7,Upi,Misc Vendor,2025-05,Friday,4
+EXP-001209,2025-05-30,Food,47.62,Upi,Zomato,2025-05,Friday,4
+EXP-000043,2025-05-30,Travel,245.72,Upi,IRCTC,2025-05,Friday,4
+EXP-000988,2025-05-31,Shopping,225.01,Card,Amazon,2025-05,Saturday,5
+EXP-000363,2025-05-31,Education,597.29,Card,Book Store,2025-05,Saturday,5
+EXP-000722,2025-05-31,Shopping,186.02,Upi,Myntra,2025-05,Saturday,5
+EXP-000661,2025-06-01,Healthcare,441.07,Wallet,Apollo Pharmacy,2025-06,Sunday,6
+EXP-000346,2025-06-01,Utilities,177.65,Netbanking,Water Supply,2025-06,Sunday,6
+EXP-001376,2025-06-01,Education,281.6,Upi,Udemy,2025-06,Sunday,6
+EXP-001495,2025-06-02,Groceries,142.44,Wallet,Reliance Fresh,2025-06,Monday,0
+EXP-001080,2025-06-02,Groceries,90.48,Upi,Local Mart,2025-06,Monday,0
+EXP-000600,2025-06-03,Shopping,234.49,Wallet,Amazon,2025-06,Tuesday,1
+EXP-000607,2025-06-03,Food,44.72,Upi,Swiggy,2025-06,Tuesday,1
+EXP-001296,2025-06-04,Travel,79.17,Card,Ola,2025-06,Wednesday,2
+EXP-000791,2025-06-05,Healthcare,107.61,Netbanking,Diagnostic Lab,2025-06,Thursday,3
+EXP-001021,2025-06-06,Rent,1574.84,Upi,Landlord Transfer,2025-06,Friday,4
+EXP-000473,2025-06-06,Entertainment,161.68,Upi,BookMyShow,2025-06,Friday,4
+EXP-000592,2025-06-06,Food,46.63,Upi,Cafe Coffee,2025-06,Friday,4
+EXP-000231,2025-06-07,Groceries,166.22,Upi,DMart,2025-06,Saturday,5
+EXP-000147,2025-06-07,Shopping,205.39,Upi,Local Store,2025-06,Saturday,5
+EXP-000898,2025-06-07,Entertainment,218.19,Cash,BookMyShow,2025-06,Saturday,5
+EXP-000544,2025-06-07,Education,423.23,Upi,Training Center,2025-06,Saturday,5
+EXP-001233,2025-06-07,Groceries,39.22,Upi,DMart,2025-06,Saturday,5
+EXP-000996,2025-06-08,Food,40.59,Card,Zomato,2025-06,Sunday,6
+EXP-000818,2025-06-08,Food,47.41,Card,Cafe Coffee,2025-06,Sunday,6
+EXP-001400,2025-06-08,Utilities,117.85,Wallet,Broadband Provider,2025-06,Sunday,6
+EXP-000978,2025-06-08,Shopping,216.2,Card,Local Store,2025-06,Sunday,6
+EXP-001008,2025-06-09,Utilities,185.87,Wallet,Electricity Board,2025-06,Monday,0
+EXP-000540,2025-06-11,Travel,309.4,Upi,Uber,2025-06,Wednesday,2
+EXP-000262,2025-06-11,Food,62.59,Wallet,Zomato,2025-06,Wednesday,2
+EXP-000153,2025-06-11,Groceries,88.13,Wallet,Local Mart,2025-06,Wednesday,2
+EXP-000336,2025-06-12,Food,58.02,Upi,Zomato,2025-06,Thursday,3
+EXP-000235,2025-06-12,Groceries,29.83,Netbanking,Reliance Fresh,2025-06,Thursday,3
+EXP-000566,2025-06-12,Groceries,162.51,Card,BigBasket,2025-06,Thursday,3
+EXP-000179,2025-06-12,Food,44.96,Cash,Office Canteen,2025-06,Thursday,3
+EXP-000893,2025-06-13,Utilities,227.8,Upi,Water Supply,2025-06,Friday,4
+EXP-000213,2025-06-13,Utilities,241.03,Upi,Water Supply,2025-06,Friday,4
+EXP-000221,2025-06-13,Unknown,227.07,Upi,Local Store,2025-06,Friday,4
+EXP-000212,2025-06-14,Travel,251.23,Upi,IRCTC,2025-06,Saturday,5
+EXP-000176,2025-06-14,Food,56.3,Upi,Cafe Coffee,2025-06,Saturday,5
+EXP-000075,2025-06-14,Food,69.98,Upi,Cafe Coffee,2025-06,Saturday,5
+EXP-001330,2025-06-15,Rent,1270.19,Upi,Property Manager,2025-06,Sunday,6
+EXP-000347,2025-06-15,Food,43.81,Cash,Cafe Coffee,2025-06,Sunday,6
+EXP-000352,2025-06-15,Travel,64.79,Upi,IRCTC,2025-06,Sunday,6
+EXP-001279,2025-06-16,Entertainment,48.37,Upi,Spotify,2025-06,Monday,0
+EXP-001109,2025-06-16,Groceries,191.74,Unknown,BigBasket,2025-06,Monday,0
+EXP-000964,2025-06-16,Travel,278.96,Upi,Uber,2025-06,Monday,0
+EXP-000167,2025-06-17,Travel,333.48,Wallet,Ola,2025-06,Tuesday,1
+EXP-001230,2025-06-18,Healthcare,261.56,Card,Diagnostic Lab,2025-06,Wednesday,2
+EXP-000867,2025-06-18,Utilities,87.88,Netbanking,Broadband Provider,2025-06,Wednesday,2
+EXP-000914,2025-06-19,Healthcare,171.05,Card,Diagnostic Lab,2025-06,Thursday,3
+EXP-001158,2025-06-20,Travel,77.0,Netbanking,IRCTC,2025-06,Friday,4
+EXP-000798,2025-06-21,Rent,1789.26,Upi,Housing Society,2025-06,Saturday,5
+EXP-000912,2025-06-21,Others,72.15,Upi,Misc Vendor,2025-06,Saturday,5
+EXP-000913,2025-06-22,Travel,166.28,Upi,Ola,2025-06,Sunday,6
+EXP-000069,2025-06-22,Food,79.06,Cash,Swiggy,2025-06,Sunday,6
+EXP-001252,2025-06-22,Healthcare,368.91,Upi,Diagnostic Lab,2025-06,Sunday,6
+EXP-000683,2025-06-22,Utilities,170.76,Card,Water Supply,2025-06,Sunday,6
+EXP-000816,2025-06-22,Shopping,159.94,Upi,Myntra,2025-06,Sunday,6
+EXP-000681,2025-06-22,Healthcare,236.34,Cash,Apollo Pharmacy,2025-06,Sunday,6
+EXP-000401,2025-06-22,Groceries,90.5,Card,Reliance Fresh,2025-06,Sunday,6
+EXP-000787,2025-06-24,Groceries,111.17,Upi,BigBasket,2025-06,Tuesday,1
+EXP-000373,2025-06-24,Education,456.37,Upi,Udemy,2025-06,Tuesday,1
+EXP-000097,2025-06-24,Groceries,84.3,Upi,Reliance Fresh,2025-06,Tuesday,1
+EXP-001122,2025-06-24,Groceries,113.63,Netbanking,Local Mart,2025-06,Tuesday,1
+EXP-000214,2025-06-24,Food,56.29,Wallet,Cafe Coffee,2025-06,Tuesday,1
+EXP-001157,2025-06-25,Education,154.04,Upi,Udemy,2025-06,Wednesday,2
+EXP-000375,2025-06-25,Rent,1881.02,Card,Housing Society,2025-06,Wednesday,2
+EXP-000854,2025-06-25,Education,445.64,Card,Training Center,2025-06,Wednesday,2
+EXP-000782,2025-06-25,Education,211.85,Wallet,Coursera,2025-06,Wednesday,2
+EXP-001024,2025-06-25,Utilities,170.97,Wallet,Broadband Provider,2025-06,Wednesday,2
+EXP-000745,2025-06-26,Groceries,179.26,Cash,Reliance Fresh,2025-06,Thursday,3
+EXP-001415,2025-06-26,Groceries,50.71,Card,Local Mart,2025-06,Thursday,3
+EXP-000904,2025-06-26,Groceries,124.69,Wallet,BigBasket,2025-06,Thursday,3
+EXP-000319,2025-06-26,Utilities,109.23,Card,Electricity Board,2025-06,Thursday,3
+EXP-000695,2025-06-26,Travel,137.81,Card,Uber,2025-06,Thursday,3
+EXP-000986,2025-06-27,Healthcare,363.22,Netbanking,Apollo Pharmacy,2025-06,Friday,4
+EXP-001118,2025-06-27,Rent,1887.57,Upi,Property Manager,2025-06,Friday,4
+EXP-000398,2025-06-27,Food,79.07,Upi,Cafe Coffee,2025-06,Friday,4
+EXP-000682,2025-06-28,Shopping,311.93,Upi,Amazon,2025-06,Saturday,5
+EXP-000465,2025-06-29,Others,79.47,Card,Gift Shop,2025-06,Sunday,6
+EXP-001349,2025-06-29,Rent,1920.66,Cash,Property Manager,2025-06,Sunday,6
+EXP-000808,2025-06-30,Groceries,117.56,Card,DMart,2025-06,Monday,0
+EXP-000839,2025-07-01,Food,69.44,Netbanking,Swiggy,2025-07,Tuesday,1
+EXP-000410,2025-07-02,Travel,241.07,Upi,Ola,2025-07,Wednesday,2
+EXP-000604,2025-07-03,Education,186.14,Card,Udemy,2025-07,Thursday,3
+EXP-000088,2025-07-04,Shopping,303.22,Upi,Flipkart,2025-07,Friday,4
+EXP-001076,2025-07-04,Groceries,181.94,Wallet,Reliance Fresh,2025-07,Friday,4
+EXP-001480,2025-07-04,Unknown,44.61,Wallet,Cafe Coffee,2025-07,Friday,4
+EXP-001221,2025-07-04,Others,60.84,Wallet,Petty Cash,2025-07,Friday,4
+EXP-001174,2025-07-05,Entertainment,182.79,Upi,Gaming Store,2025-07,Saturday,5
+EXP-001273,2025-07-05,Education,518.76,Upi,Training Center,2025-07,Saturday,5
+EXP-000516,2025-07-05,Shopping,363.4,Upi,Local Store,2025-07,Saturday,5
+EXP-000785,2025-07-05,Entertainment,121.34,Netbanking,BookMyShow,2025-07,Saturday,5
+EXP-000355,2025-07-05,Food,57.88,Wallet,Office Canteen,2025-07,Saturday,5
+EXP-000572,2025-07-06,Education,396.14,Cash,Coursera,2025-07,Sunday,6
+EXP-000266,2025-07-06,Others,87.02,Upi,Petty Cash,2025-07,Sunday,6
+EXP-001443,2025-07-06,Food,33.18,Cash,Office Canteen,2025-07,Sunday,6
+EXP-001069,2025-07-06,Groceries,178.86,Card,Reliance Fresh,2025-07,Sunday,6
+EXP-000402,2025-07-07,Groceries,101.59,Upi,DMart,2025-07,Monday,0
+EXP-001183,2025-07-07,Travel,256.68,Upi,Fuel Station,2025-07,Monday,0
+EXP-001276,2025-07-07,Education,606.99,Card,Book Store,2025-07,Monday,0
+EXP-000699,2025-07-08,Food,51.58,Upi,Cafe Coffee,2025-07,Tuesday,1
+EXP-001034,2025-07-08,Utilities,188.35,Card,Broadband Provider,2025-07,Tuesday,1
+EXP-000447,2025-07-08,Others,87.45,Upi,Gift Shop,2025-07,Tuesday,1
+EXP-001429,2025-07-08,Food,73.42,Card,Swiggy,2025-07,Tuesday,1
+EXP-001193,2025-07-09,Groceries,101.73,Card,Reliance Fresh,2025-07,Wednesday,2
+EXP-001104,2025-07-09,Unknown,386.14,Upi,Flipkart,2025-07,Wednesday,2
+EXP-000371,2025-07-10,Shopping,268.39,Upi,Local Store,2025-07,Thursday,3
+EXP-000139,2025-07-10,Travel,147.32,Card,Fuel Station,2025-07,Thursday,3
+EXP-000419,2025-07-10,Utilities,128.9,Card,Electricity Board,2025-07,Thursday,3
+EXP-000965,2025-07-11,Travel,81.87,Upi,IRCTC,2025-07,Friday,4
+EXP-000613,2025-07-11,Shopping,348.77,Wallet,Flipkart,2025-07,Friday,4
+EXP-000849,2025-07-13,Food,49.51,Cash,Zomato,2025-07,Sunday,6
+EXP-000612,2025-07-13,Education,275.26,Card,Training Center,2025-07,Sunday,6
+EXP-000322,2025-07-13,Travel,230.85,Cash,Ola,2025-07,Sunday,6
+EXP-000157,2025-07-13,Food,47.49,Cash,Swiggy,2025-07,Sunday,6
+EXP-001455,2025-07-15,Groceries,111.52,Netbanking,DMart,2025-07,Tuesday,1
+EXP-000952,2025-07-15,Shopping,144.86,Upi,Amazon,2025-07,Tuesday,1
+EXP-000379,2025-07-16,Travel,318.54,Card,Fuel Station,2025-07,Wednesday,2
+EXP-001150,2025-07-16,Shopping,105.61,Upi,Local Store,2025-07,Wednesday,2
+EXP-000503,2025-07-16,Shopping,193.02,Upi,Amazon,2025-07,Wednesday,2
+EXP-000538,2025-07-18,Utilities,149.88,Netbanking,Water Supply,2025-07,Friday,4
+EXP-000304,2025-07-18,Food,35.74,Upi,Cafe Coffee,2025-07,Friday,4
+EXP-001160,2025-07-18,Others,40.85,Cash,Misc Vendor,2025-07,Friday,4
+EXP-000855,2025-07-19,Shopping,158.99,Wallet,Flipkart,2025-07,Saturday,5
+EXP-000933,2025-07-19,Entertainment,181.51,Card,Spotify,2025-07,Saturday,5
+EXP-000148,2025-07-20,Entertainment,107.98,Upi,BookMyShow,2025-07,Sunday,6
+EXP-001389,2025-07-20,Travel,33.08,Cash,Fuel Station,2025-07,Sunday,6
+EXP-000760,2025-07-20,Travel,178.93,Card,Fuel Station,2025-07,Sunday,6
+EXP-000413,2025-07-21,Rent,1104.15,Cash,Housing Society,2025-07,Monday,0
+EXP-000292,2025-07-22,Rent,1767.23,Card,Landlord Transfer,2025-07,Tuesday,1
+EXP-000223,2025-07-24,Others,56.4,Upi,Gift Shop,2025-07,Thursday,3
+EXP-000114,2025-07-24,Utilities,174.97,Upi,Electricity Board,2025-07,Thursday,3
+EXP-000421,2025-07-24,Rent,1322.92,Card,Property Manager,2025-07,Thursday,3
+EXP-001011,2025-07-25,Utilities,181.1,Wallet,Electricity Board,2025-07,Friday,4
+EXP-000708,2025-07-25,Entertainment,158.43,Upi,Netflix,2025-07,Friday,4
+EXP-000028,2025-07-25,Travel,256.07,Upi,Fuel Station,2025-07,Friday,4
+EXP-001063,2025-07-26,Groceries,156.75,Upi,Local Mart,2025-07,Saturday,5
+EXP-000757,2025-07-27,Groceries,194.49,Upi,DMart,2025-07,Sunday,6
+EXP-000078,2025-07-27,Others,33.02,Card,Gift Shop,2025-07,Sunday,6
+EXP-000201,2025-07-28,Travel,125.2,Upi,IRCTC,2025-07,Monday,0
+EXP-000449,2025-07-28,Food,38.49,Upi,Swiggy,2025-07,Monday,0
+EXP-000159,2025-07-29,Food,51.45,Card,Swiggy,2025-07,Tuesday,1
+EXP-000623,2025-07-29,Food,74.07,Upi,Swiggy,2025-07,Tuesday,1
+EXP-000614,2025-07-30,Education,469.78,Upi,Udemy,2025-07,Wednesday,2
+EXP-000099,2025-07-30,Others,31.44,Card,Donation,2025-07,Wednesday,2
+EXP-001395,2025-07-30,Healthcare,176.77,Wallet,Diagnostic Lab,2025-07,Wednesday,2
+EXP-001461,2025-07-31,Food,63.32,Card,Swiggy,2025-07,Thursday,3
+EXP-000385,2025-07-31,Shopping,261.19,Card,Myntra,2025-07,Thursday,3
+EXP-000196,2025-07-31,Shopping,129.55,Upi,Myntra,2025-07,Thursday,3
+EXP-001097,2025-07-31,Entertainment,210.62,Upi,Spotify,2025-07,Thursday,3
+EXP-000917,2025-08-01,Healthcare,312.38,Netbanking,Clinic,2025-08,Friday,4
+EXP-000085,2025-08-01,Healthcare,264.31,Wallet,Clinic,2025-08,Friday,4
+EXP-000270,2025-08-01,Rent,1980.06,Cash,Housing Society,2025-08,Friday,4
+EXP-000713,2025-08-02,Travel,214.79,Upi,IRCTC,2025-08,Saturday,5
+EXP-000120,2025-08-03,Groceries,104.63,Wallet,DMart,2025-08,Sunday,6
+EXP-000438,2025-08-04,Food,32.85,Upi,Swiggy,2025-08,Monday,0
+EXP-000567,2025-08-04,Groceries,115.05,Upi,BigBasket,2025-08,Monday,0
+EXP-000110,2025-08-04,Unknown,1279.0,Upi,Housing Society,2025-08,Monday,0
+EXP-001161,2025-08-05,Utilities,173.64,Card,Electricity Board,2025-08,Tuesday,1
+EXP-001120,2025-08-05,Groceries,105.61,Card,DMart,2025-08,Tuesday,1
+EXP-000772,2025-08-05,Entertainment,173.73,Wallet,Spotify,2025-08,Tuesday,1
+EXP-000947,2025-08-05,Groceries,132.64,Upi,Reliance Fresh,2025-08,Tuesday,1
+EXP-000997,2025-08-06,Healthcare,443.31,Upi,Diagnostic Lab,2025-08,Wednesday,2
+EXP-000180,2025-08-06,Healthcare,395.14,Upi,Diagnostic Lab,2025-08,Wednesday,2
+EXP-001056,2025-08-07,Groceries,173.29,Upi,BigBasket,2025-08,Thursday,3
+EXP-000400,2025-08-07,Utilities,142.82,Netbanking,Electricity Board,2025-08,Thursday,3
+EXP-000254,2025-08-07,Travel,194.82,Card,IRCTC,2025-08,Thursday,3
+EXP-000645,2025-08-08,Travel,270.2,Upi,Fuel Station,2025-08,Friday,4
+EXP-000552,2025-08-08,Shopping,365.32,Upi,Flipkart,2025-08,Friday,4
+EXP-001066,2025-08-09,Food,68.17,Cash,Cafe Coffee,2025-08,Saturday,5
+EXP-000455,2025-08-09,Others,80.5,Upi,Misc Vendor,2025-08,Saturday,5
+EXP-000823,2025-08-09,Utilities,153.77,Wallet,Water Supply,2025-08,Saturday,5
+EXP-001351,2025-08-09,Rent,1299.98,Cash,Property Manager,2025-08,Saturday,5
+EXP-001444,2025-08-09,Food,66.43,Card,Cafe Coffee,2025-08,Saturday,5
+EXP-001028,2025-08-09,Rent,1115.67,Netbanking,Housing Society,2025-08,Saturday,5
+EXP-001176,2025-08-09,Groceries,142.1,Wallet,Reliance Fresh,2025-08,Saturday,5
+EXP-000748,2025-08-09,Others,73.97,Upi,Gift Shop,2025-08,Saturday,5
+EXP-000181,2025-08-10,Groceries,127.17,Card,Reliance Fresh,2025-08,Sunday,6
+EXP-000885,2025-08-10,Food,36.78,Card,Zomato,2025-08,Sunday,6
+EXP-000991,2025-08-10,Education,207.72,Cash,Udemy,2025-08,Sunday,6
+EXP-000689,2025-08-10,Travel,74.84,Upi,Ola,2025-08,Sunday,6
+EXP-000311,2025-08-11,Travel,136.76,Upi,Uber,2025-08,Monday,0
+EXP-000761,2025-08-12,Travel,316.51,Upi,Fuel Station,2025-08,Tuesday,1
+EXP-000876,2025-08-12,Groceries,28.96,Wallet,BigBasket,2025-08,Tuesday,1
+EXP-001194,2025-08-12,Utilities,113.96,Cash,Water Supply,2025-08,Tuesday,1
+EXP-000431,2025-08-12,Groceries,73.96,Wallet,BigBasket,2025-08,Tuesday,1
+EXP-000104,2025-08-12,Groceries,128.32,Netbanking,DMart,2025-08,Tuesday,1
+EXP-000420,2025-08-12,Shopping,313.23,Upi,Flipkart,2025-08,Tuesday,1
+EXP-001246,2025-08-13,Others,72.49,Card,Donation,2025-08,Wednesday,2
+EXP-000684,2025-08-13,Groceries,130.47,Wallet,DMart,2025-08,Wednesday,2
+EXP-000719,2025-08-14,Shopping,336.9,Upi,Local Store,2025-08,Thursday,3
+EXP-000960,2025-08-14,Travel,131.53,Upi,Ola,2025-08,Thursday,3
+EXP-001416,2025-08-15,Groceries,147.15,Card,BigBasket,2025-08,Friday,4
+EXP-000562,2025-08-15,Utilities,151.67,Netbanking,Electricity Board,2025-08,Friday,4
+EXP-001262,2025-08-15,Travel,86.75,Wallet,Fuel Station,2025-08,Friday,4
+EXP-001178,2025-08-15,Utilities,206.23,Netbanking,Water Supply,2025-08,Friday,4
+EXP-000670,2025-08-15,Shopping,343.77,Cash,Amazon,2025-08,Friday,4
+EXP-000217,2025-08-16,Others,20.7,Card,Misc Vendor,2025-08,Saturday,5
+EXP-001450,2025-08-16,Utilities,156.17,Cash,Water Supply,2025-08,Saturday,5
+EXP-000889,2025-08-16,Travel,239.03,Wallet,Ola,2025-08,Saturday,5
+EXP-000232,2025-08-16,Food,41.06,Cash,Cafe Coffee,2025-08,Saturday,5
+EXP-000672,2025-08-16,Entertainment,176.2,Upi,Netflix,2025-08,Saturday,5
+EXP-000039,2025-08-17,Shopping,300.3,Card,Amazon,2025-08,Sunday,6
+EXP-000047,2025-08-17,Groceries,64.57,Upi,DMart,2025-08,Sunday,6
+EXP-001335,2025-08-17,Utilities,178.11,Card,Broadband Provider,2025-08,Sunday,6
+EXP-000005,2025-08-17,Food,69.13,Card,Office Canteen,2025-08,Sunday,6
+EXP-001259,2025-08-18,Travel,197.87,Card,Fuel Station,2025-08,Monday,0
+EXP-000833,2025-08-18,Food,64.81,Upi,Swiggy,2025-08,Monday,0
+EXP-000921,2025-08-18,Rent,1135.8,Upi,Housing Society,2025-08,Monday,0
+EXP-000910,2025-08-18,Shopping,391.03,Card,Local Store,2025-08,Monday,0
+EXP-000918,2025-08-19,Utilities,111.16,Upi,Water Supply,2025-08,Tuesday,1
+EXP-000724,2025-08-19,Travel,211.9,Card,Uber,2025-08,Tuesday,1
+EXP-001481,2025-08-19,Healthcare,205.3,Wallet,Diagnostic Lab,2025-08,Tuesday,1
+EXP-000919,2025-08-19,Groceries,173.33,Cash,Reliance Fresh,2025-08,Tuesday,1
+EXP-001134,2025-08-20,Utilities,161.9,Wallet,Water Supply,2025-08,Wednesday,2
+EXP-001081,2025-08-20,Groceries,59.76,Card,BigBasket,2025-08,Wednesday,2
+EXP-000321,2025-08-20,Groceries,62.26,Upi,DMart,2025-08,Wednesday,2
+EXP-000880,2025-08-20,Shopping,286.83,Card,Flipkart,2025-08,Wednesday,2
+EXP-000753,2025-08-21,Others,48.37,Cash,Donation,2025-08,Thursday,3
+EXP-000654,2025-08-21,Food,53.79,Upi,Office Canteen,2025-08,Thursday,3
+EXP-000902,2025-08-21,Education,548.78,Upi,Book Store,2025-08,Thursday,3
+EXP-001257,2025-08-22,Entertainment,207.59,Card,Netflix,2025-08,Friday,4
+EXP-000837,2025-08-22,Others,34.69,Upi,Misc Vendor,2025-08,Friday,4
+EXP-000925,2025-08-22,Groceries,46.9,Upi,BigBasket,2025-08,Friday,4
+EXP-001489,2025-08-22,Food,73.09,Wallet,Cafe Coffee,2025-08,Friday,4
+EXP-001363,2025-08-22,Entertainment,155.68,Upi,BookMyShow,2025-08,Friday,4
+EXP-001219,2025-08-23,Food,58.8,Cash,Swiggy,2025-08,Saturday,5
+EXP-000004,2025-08-23,Utilities,220.17,Netbanking,Water Supply,2025-08,Saturday,5
+EXP-001155,2025-08-24,Rent,1931.23,Upi,Landlord Transfer,2025-08,Sunday,6
+EXP-000134,2025-08-24,Food,49.95,Card,Zomato,2025-08,Sunday,6
+EXP-001397,2025-08-25,Travel,254.49,Unknown,Fuel Station,2025-08,Monday,0
+EXP-000508,2025-08-25,Shopping,173.64,Netbanking,Amazon,2025-08,Monday,0
+EXP-001089,2025-08-26,Food,50.86,Wallet,Office Canteen,2025-08,Tuesday,1
+EXP-001418,2025-08-26,Entertainment,125.91,Upi,BookMyShow,2025-08,Tuesday,1
+EXP-001468,2025-08-26,Entertainment,206.64,Card,Netflix,2025-08,Tuesday,1
+EXP-000397,2025-08-27,Food,43.69,Upi,Swiggy,2025-08,Wednesday,2
+EXP-001254,2025-08-27,Rent,1651.21,Upi,Property Manager,2025-08,Wednesday,2
+EXP-000164,2025-08-27,Travel,244.22,Card,IRCTC,2025-08,Wednesday,2
+EXP-000404,2025-08-28,Education,284.62,Unknown,Udemy,2025-08,Thursday,3
+EXP-000476,2025-08-28,Healthcare,420.68,Cash,Apollo Pharmacy,2025-08,Thursday,3
+EXP-000829,2025-08-28,Education,304.23,Upi,Training Center,2025-08,Thursday,3
+EXP-000408,2025-08-28,Groceries,34.99,Cash,BigBasket,2025-08,Thursday,3
+EXP-000819,2025-08-28,Shopping,103.85,Cash,Flipkart,2025-08,Thursday,3
+EXP-001147,2025-08-29,Groceries,106.68,Wallet,Reliance Fresh,2025-08,Friday,4
+EXP-001293,2025-08-29,Utilities,85.67,Wallet,Broadband Provider,2025-08,Friday,4
+EXP-000687,2025-08-29,Shopping,242.56,Card,Myntra,2025-08,Friday,4
+EXP-000739,2025-08-30,Utilities,87.11,Upi,Electricity Board,2025-08,Saturday,5
+EXP-000773,2025-08-30,Shopping,296.34,Card,Local Store,2025-08,Saturday,5
+EXP-000796,2025-08-31,Travel,311.28,Cash,IRCTC,2025-08,Sunday,6
+EXP-000498,2025-08-31,Groceries,101.82,Upi,BigBasket,2025-08,Sunday,6
+EXP-000846,2025-09-01,Shopping,50.36,Wallet,Local Store,2025-09,Monday,0
+EXP-000350,2025-09-01,Entertainment,69.89,Card,Netflix,2025-09,Monday,0
+EXP-000861,2025-09-01,Groceries,150.56,Card,DMart,2025-09,Monday,0
+EXP-000865,2025-09-01,Education,480.0,Upi,Training Center,2025-09,Monday,0
+EXP-001115,2025-09-01,Travel,207.68,Netbanking,IRCTC,2025-09,Monday,0
+EXP-000205,2025-09-01,Healthcare,55.3,Netbanking,Diagnostic Lab,2025-09,Monday,0
+EXP-000168,2025-09-02,Groceries,171.95,Wallet,DMart,2025-09,Tuesday,1
+EXP-000616,2025-09-03,Groceries,90.49,Netbanking,DMart,2025-09,Wednesday,2
+EXP-001263,2025-09-03,Utilities,96.35,Upi,Water Supply,2025-09,Wednesday,2
+EXP-001015,2025-09-03,Shopping,131.12,Upi,Myntra,2025-09,Wednesday,2
+EXP-001303,2025-09-04,Travel,118.29,Upi,Fuel Station,2025-09,Thursday,3
+EXP-001500,2025-09-04,Travel,231.72,Card,Ola,2025-09,Thursday,3
+EXP-000935,2025-09-05,Food,27.68,Upi,Cafe Coffee,2025-09,Friday,4
+EXP-000036,2025-09-05,Travel,125.9,Netbanking,Fuel Station,2025-09,Friday,4
+EXP-000691,2025-09-05,Travel,241.82,Upi,Uber,2025-09,Friday,4
+EXP-001476,2025-09-05,Travel,170.07,Card,IRCTC,2025-09,Friday,4
+EXP-000763,2025-09-05,Healthcare,343.15,Card,Diagnostic Lab,2025-09,Friday,4
+EXP-000983,2025-09-06,Food,62.13,Card,Cafe Coffee,2025-09,Saturday,5
+EXP-000265,2025-09-06,Rent,1299.04,Card,Property Manager,2025-09,Saturday,5
+EXP-000458,2025-09-06,Education,396.71,Netbanking,Training Center,2025-09,Saturday,5
+EXP-000282,2025-09-07,Travel,241.85,Upi,Uber,2025-09,Sunday,6
+EXP-001046,2025-09-07,Utilities,201.87,Upi,Electricity Board,2025-09,Sunday,6
+EXP-001167,2025-09-07,Travel,66.54,Upi,Ola,2025-09,Sunday,6
+EXP-000365,2025-09-07,Food,78.73,Wallet,Office Canteen,2025-09,Sunday,6
+EXP-000730,2025-09-07,Groceries,165.97,Card,DMart,2025-09,Sunday,6
+EXP-000414,2025-09-08,Rent,1207.71,Upi,Housing Society,2025-09,Monday,0
+EXP-000993,2025-09-08,Healthcare,48.75,Wallet,Diagnostic Lab,2025-09,Monday,0
+EXP-000657,2025-09-09,Education,488.95,Wallet,Coursera,2025-09,Tuesday,1
+EXP-001457,2025-09-09,Utilities,151.93,Card,Electricity Board,2025-09,Tuesday,1
+EXP-001409,2025-09-09,Food,47.05,Upi,Cafe Coffee,2025-09,Tuesday,1
+EXP-000847,2025-09-09,Travel,221.3,Netbanking,IRCTC,2025-09,Tuesday,1
+EXP-000287,2025-09-10,Shopping,254.95,Card,Myntra,2025-09,Wednesday,2
+EXP-001479,2025-09-10,Utilities,200.37,Card,Broadband Provider,2025-09,Wednesday,2
+EXP-000072,2025-09-11,Others,42.57,Cash,Misc Vendor,2025-09,Thursday,3
+EXP-001404,2025-09-11,Healthcare,172.39,Upi,Clinic,2025-09,Thursday,3
+EXP-000984,2025-09-12,Groceries,174.73,Card,BigBasket,2025-09,Friday,4
+EXP-000887,2025-09-12,Entertainment,156.66,Card,Gaming Store,2025-09,Friday,4
+EXP-000388,2025-09-12,Groceries,166.15,Wallet,Reliance Fresh,2025-09,Friday,4
+EXP-000010,2025-09-13,Groceries,130.31,Card,BigBasket,2025-09,Saturday,5
+EXP-000407,2025-09-13,Utilities,239.86,Card,Broadband Provider,2025-09,Saturday,5
+EXP-001308,2025-09-13,Entertainment,157.66,Card,Spotify,2025-09,Saturday,5
+EXP-000795,2025-09-13,Travel,171.59,Upi,Ola,2025-09,Saturday,5
+EXP-000725,2025-09-14,Others,32.09,Card,Misc Vendor,2025-09,Sunday,6
+EXP-001378,2025-09-15,Shopping,223.77,Upi,Local Store,2025-09,Monday,0
+EXP-000175,2025-09-15,Entertainment,132.21,Upi,Spotify,2025-09,Monday,0
+EXP-000856,2025-09-15,Groceries,99.66,Wallet,Local Mart,2025-09,Monday,0
+EXP-000998,2025-09-15,Groceries,86.49,Card,Reliance Fresh,2025-09,Monday,0
+EXP-000961,2025-09-15,Groceries,179.58,Netbanking,DMart,2025-09,Monday,0
+EXP-000188,2025-09-16,Groceries,144.68,Netbanking,Reliance Fresh,2025-09,Tuesday,1
+EXP-000866,2025-09-16,Healthcare,88.6,Card,Apollo Pharmacy,2025-09,Tuesday,1
+EXP-001341,2025-09-16,Entertainment,101.37,Upi,BookMyShow,2025-09,Tuesday,1
+EXP-001164,2025-09-17,Utilities,166.77,Wallet,Electricity Board,2025-09,Wednesday,2
+EXP-000934,2025-09-17,Travel,243.82,Wallet,Ola,2025-09,Wednesday,2
+EXP-000815,2025-09-17,Food,47.41,Cash,Swiggy,2025-09,Wednesday,2
+EXP-000466,2025-09-18,Groceries,115.53,Card,Reliance Fresh,2025-09,Thursday,3
+EXP-000377,2025-09-19,Education,172.77,Card,Udemy,2025-09,Friday,4
+EXP-001098,2025-09-19,Food,29.34,Upi,Office Canteen,2025-09,Friday,4
+EXP-000908,2025-09-19,Groceries,52.36,Cash,BigBasket,2025-09,Friday,4
+EXP-001325,2025-09-20,Food,52.09,Wallet,Swiggy,2025-09,Saturday,5
+EXP-000515,2025-09-20,Travel,219.64,Upi,Ola,2025-09,Saturday,5
+EXP-001030,2025-09-20,Groceries,153.12,Upi,Reliance Fresh,2025-09,Saturday,5
+EXP-001229,2025-09-20,Utilities,229.44,Wallet,Electricity Board,2025-09,Saturday,5
+EXP-000686,2025-09-20,Travel,163.53,Netbanking,Uber,2025-09,Saturday,5
+EXP-000968,2025-09-20,Food,57.27,Cash,Zomato,2025-09,Saturday,5
+EXP-001314,2025-09-21,Shopping,61.92,Cash,Myntra,2025-09,Sunday,6
+EXP-000392,2025-09-21,Shopping,249.03,Upi,Myntra,2025-09,Sunday,6
+EXP-001100,2025-09-22,Travel,145.15,Cash,Fuel Station,2025-09,Monday,0
+EXP-001020,2025-09-22,Groceries,139.46,Upi,Local Mart,2025-09,Monday,0
+EXP-000531,2025-09-22,Travel,311.57,Card,Ola,2025-09,Monday,0
+EXP-001333,2025-09-23,Utilities,170.53,Upi,Water Supply,2025-09,Tuesday,1
+EXP-001018,2025-09-23,Food,52.16,Upi,Zomato,2025-09,Tuesday,1
+EXP-001065,2025-09-24,Food,34.77,Card,Office Canteen,2025-09,Wednesday,2
+EXP-000105,2025-09-24,Utilities,238.23,Upi,Broadband Provider,2025-09,Wednesday,2
+EXP-000288,2025-09-24,Rent,1730.53,Card,Landlord Transfer,2025-09,Wednesday,2
+EXP-001488,2025-09-25,Groceries,74.69,Card,Reliance Fresh,2025-09,Thursday,3
+EXP-000554,2025-09-25,Food,40.96,Upi,Office Canteen,2025-09,Thursday,3
+EXP-001091,2025-09-26,Groceries,194.49,Card,BigBasket,2025-09,Friday,4
+EXP-000716,2025-09-26,Rent,1260.67,Cash,Property Manager,2025-09,Friday,4
+EXP-000679,2025-09-26,Food,38.09,Card,Swiggy,2025-09,Friday,4
+EXP-000571,2025-09-26,Groceries,146.58,Cash,Local Mart,2025-09,Friday,4
+EXP-000656,2025-09-27,Rent,998.04,Upi,Landlord Transfer,2025-09,Saturday,5
+EXP-000145,2025-09-27,Food,71.03,Wallet,Cafe Coffee,2025-09,Saturday,5
+EXP-000892,2025-09-27,Groceries,88.63,Cash,Local Mart,2025-09,Saturday,5
+EXP-001295,2025-09-27,Unknown,67.01,Card,Reliance Fresh,2025-09,Saturday,5
+EXP-001299,2025-09-28,Travel,266.85,Card,Uber,2025-09,Sunday,6
+EXP-001434,2025-09-28,Entertainment,69.05,Upi,Gaming Store,2025-09,Sunday,6
+EXP-000204,2025-09-28,Shopping,292.56,Card,Local Store,2025-09,Sunday,6
+EXP-000080,2025-09-28,Healthcare,258.61,Card,Diagnostic Lab,2025-09,Sunday,6
+EXP-001438,2025-09-29,Education,316.26,Wallet,Training Center,2025-09,Monday,0
+EXP-000530,2025-09-30,Rent,1809.5,Card,Landlord Transfer,2025-09,Tuesday,1
+EXP-000797,2025-09-30,Shopping,117.87,Upi,Local Store,2025-09,Tuesday,1
+EXP-000953,2025-09-30,Groceries,131.21,Card,Local Mart,2025-09,Tuesday,1
+EXP-001255,2025-09-30,Food,32.97,Upi,Cafe Coffee,2025-09,Tuesday,1
+EXP-000390,2025-09-30,Healthcare,429.23,Upi,Apollo Pharmacy,2025-09,Tuesday,1
+EXP-000696,2025-10-02,Shopping,196.78,Cash,Flipkart,2025-10,Thursday,3
+EXP-000928,2025-10-03,Food,48.94,Card,Swiggy,2025-10,Friday,4
+EXP-000369,2025-10-03,Groceries,116.4,Card,Reliance Fresh,2025-10,Friday,4
+EXP-000499,2025-10-03,Food,76.91,Upi,Office Canteen,2025-10,Friday,4
+EXP-001215,2025-10-04,Food,71.67,Upi,Swiggy,2025-10,Saturday,5
+EXP-001186,2025-10-04,Travel,202.68,Upi,Ola,2025-10,Saturday,5
+EXP-000619,2025-10-05,Travel,100.55,Wallet,Fuel Station,2025-10,Sunday,6
+EXP-001077,2025-10-05,Shopping,367.97,Upi,Myntra,2025-10,Sunday,6
+EXP-001408,2025-10-06,Shopping,295.23,Cash,Amazon,2025-10,Monday,0
+EXP-000488,2025-10-07,Utilities,206.41,Upi,Water Supply,2025-10,Tuesday,1
+EXP-000944,2025-10-08,Utilities,188.48,Card,Electricity Board,2025-10,Wednesday,2
+EXP-001410,2025-10-08,Shopping,238.07,Upi,Flipkart,2025-10,Wednesday,2
+EXP-001345,2025-10-08,Education,592.62,Card,Training Center,2025-10,Wednesday,2
+EXP-001439,2025-10-08,Entertainment,173.86,Card,Gaming Store,2025-10,Wednesday,2
+EXP-000296,2025-10-10,Food,59.26,Netbanking,Office Canteen,2025-10,Friday,4
+EXP-000868,2025-10-10,Travel,184.41,Upi,Uber,2025-10,Friday,4
+EXP-000348,2025-10-10,Groceries,167.8,Upi,Local Mart,2025-10,Friday,4
+EXP-000034,2025-10-10,Entertainment,66.29,Upi,Spotify,2025-10,Friday,4
+EXP-001241,2025-10-12,Others,17.0,Netbanking,Gift Shop,2025-10,Sunday,6
+EXP-000715,2025-10-12,Travel,206.44,Card,IRCTC,2025-10,Sunday,6
+EXP-001398,2025-10-13,Groceries,91.46,Upi,DMart,2025-10,Monday,0
+EXP-001177,2025-10-13,Groceries,64.61,Card,Local Mart,2025-10,Monday,0
+EXP-000563,2025-10-13,Rent,1549.98,Card,Housing Society,2025-10,Monday,0
+EXP-001169,2025-10-13,Entertainment,112.8,Netbanking,Netflix,2025-10,Monday,0
+EXP-000131,2025-10-13,Others,86.45,Cash,Petty Cash,2025-10,Monday,0
+EXP-000225,2025-10-13,Travel,100.75,Upi,IRCTC,2025-10,Monday,0
+EXP-000041,2025-10-13,Travel,130.54,Card,IRCTC,2025-10,Monday,0
+EXP-000569,2025-10-14,Food,68.82,Upi,Swiggy,2025-10,Tuesday,1
+EXP-000340,2025-10-15,Travel,319.08,Cash,Fuel Station,2025-10,Wednesday,2
+EXP-001041,2025-10-15,Others,57.3,Upi,Petty Cash,2025-10,Wednesday,2
+EXP-001359,2025-10-16,Healthcare,354.87,Cash,Diagnostic Lab,2025-10,Thursday,3
+EXP-000445,2025-10-16,Utilities,97.44,Cash,Electricity Board,2025-10,Thursday,3
+EXP-001292,2025-10-16,Shopping,188.62,Upi,Amazon,2025-10,Thursday,3
+EXP-001326,2025-10-16,Groceries,152.62,Wallet,Reliance Fresh,2025-10,Thursday,3
+EXP-000520,2025-10-18,Education,444.28,Cash,Coursera,2025-10,Saturday,5
+EXP-000457,2025-10-18,Healthcare,396.25,Cash,Clinic,2025-10,Saturday,5
+EXP-001067,2025-10-18,Utilities,111.4,Wallet,Electricity Board,2025-10,Saturday,5
+EXP-001323,2025-10-18,Food,55.5,Upi,Office Canteen,2025-10,Saturday,5
+EXP-001374,2025-10-19,Shopping,163.22,Card,Amazon,2025-10,Sunday,6
+EXP-000585,2025-10-19,Travel,111.9,Netbanking,Ola,2025-10,Sunday,6
+EXP-001207,2025-10-20,Groceries,161.2,Cash,DMart,2025-10,Monday,0
+EXP-000178,2025-10-20,Groceries,123.88,Card,BigBasket,2025-10,Monday,0
+EXP-000811,2025-10-21,Food,51.3,Wallet,Office Canteen,2025-10,Tuesday,1
+EXP-000969,2025-10-21,Food,45.52,Cash,Zomato,2025-10,Tuesday,1
+EXP-000468,2025-10-21,Groceries,120.25,Netbanking,Reliance Fresh,2025-10,Tuesday,1
+EXP-000747,2025-10-22,Entertainment,70.98,Netbanking,Spotify,2025-10,Wednesday,2
+EXP-000831,2025-10-22,Groceries,147.94,Wallet,BigBasket,2025-10,Wednesday,2
+EXP-000975,2025-10-22,Groceries,154.14,Cash,BigBasket,2025-10,Wednesday,2
+EXP-000532,2025-10-23,Education,266.79,Netbanking,Udemy,2025-10,Thursday,3
+EXP-000462,2025-10-23,Food,53.96,Upi,Zomato,2025-10,Thursday,3
+EXP-000091,2025-10-24,Shopping,222.53,Card,Amazon,2025-10,Friday,4
+EXP-000049,2025-10-24,Groceries,106.57,Netbanking,Local Mart,2025-10,Friday,4
+EXP-001159,2025-10-24,Education,220.68,Card,Book Store,2025-10,Friday,4
+EXP-000956,2025-10-25,Rent,984.47,Cash,Landlord Transfer,2025-10,Saturday,5
+EXP-000593,2025-10-25,Entertainment,76.14,Card,BookMyShow,2025-10,Saturday,5
+EXP-001121,2025-10-26,Education,432.85,Upi,Training Center,2025-10,Sunday,6
+EXP-001347,2025-10-26,Others,19.22,Upi,Misc Vendor,2025-10,Sunday,6
+EXP-001497,2025-10-27,Groceries,185.92,Upi,Reliance Fresh,2025-10,Monday,0
+EXP-001453,2025-10-28,Entertainment,193.86,Cash,BookMyShow,2025-10,Tuesday,1
+EXP-000825,2025-10-28,Food,58.27,Card,Zomato,2025-10,Tuesday,1
+EXP-000915,2025-10-28,Others,45.68,Card,Petty Cash,2025-10,Tuesday,1
+EXP-000923,2025-10-29,Groceries,121.42,Cash,Reliance Fresh,2025-10,Wednesday,2
+EXP-000504,2025-10-29,Entertainment,229.76,Card,Netflix,2025-10,Wednesday,2
+EXP-000692,2025-10-29,Groceries,49.26,Upi,Local Mart,2025-10,Wednesday,2
+EXP-000040,2025-10-29,Food,60.15,Netbanking,Cafe Coffee,2025-10,Wednesday,2
+EXP-001126,2025-10-30,Rent,1669.87,Upi,Housing Society,2025-10,Thursday,3
+EXP-000775,2025-10-30,Education,311.92,Cash,Training Center,2025-10,Thursday,3
+EXP-001354,2025-10-30,Entertainment,129.75,Upi,BookMyShow,2025-10,Thursday,3
+EXP-000193,2025-10-30,Food,47.96,Card,Office Canteen,2025-10,Thursday,3
+EXP-001342,2025-10-30,Shopping,236.3,Upi,Local Store,2025-10,Thursday,3
+EXP-001168,2025-10-31,Others,25.67,Upi,Gift Shop,2025-10,Friday,4
+EXP-001269,2025-10-31,Groceries,83.49,Upi,Reliance Fresh,2025-10,Friday,4
+EXP-000280,2025-10-31,Others,31.2,Upi,Gift Shop,2025-10,Friday,4
+EXP-000477,2025-11-01,Groceries,74.74,Upi,Local Mart,2025-11,Saturday,5
+EXP-000591,2025-11-01,Entertainment,80.41,Cash,Gaming Store,2025-11,Saturday,5
+EXP-000517,2025-11-01,Groceries,175.0,Upi,Local Mart,2025-11,Saturday,5
+EXP-001285,2025-11-02,Shopping,192.66,Upi,Amazon,2025-11,Sunday,6
+EXP-001284,2025-11-03,Food,54.69,Card,Swiggy,2025-11,Monday,0
+EXP-000939,2025-11-03,Food,40.79,Wallet,Zomato,2025-11,Monday,0
+EXP-000608,2025-11-04,Food,49.47,Card,Swiggy,2025-11,Tuesday,1
+EXP-001127,2025-11-04,Education,599.46,Netbanking,Training Center,2025-11,Tuesday,1
+EXP-000674,2025-11-04,Travel,169.12,Card,Fuel Station,2025-11,Tuesday,1
+EXP-000141,2025-11-05,Food,44.29,Card,Swiggy,2025-11,Wednesday,2
+EXP-000845,2025-11-06,Shopping,137.67,Wallet,Myntra,2025-11,Thursday,3
+EXP-000334,2025-11-06,Groceries,154.96,Card,Reliance Fresh,2025-11,Thursday,3
+EXP-000500,2025-11-07,Education,439.62,Upi,Training Center,2025-11,Friday,4
+EXP-001435,2025-11-07,Travel,209.78,Card,IRCTC,2025-11,Friday,4
+EXP-000017,2025-11-08,Food,41.32,Wallet,Swiggy,2025-11,Saturday,5
+EXP-000158,2025-11-08,Groceries,127.66,Cash,Reliance Fresh,2025-11,Saturday,5
+EXP-000576,2025-11-08,Food,17.43,Card,Cafe Coffee,2025-11,Saturday,5
+EXP-001387,2025-11-08,Others,40.12,Card,Misc Vendor,2025-11,Saturday,5
+EXP-000635,2025-11-09,Groceries,110.94,Cash,Local Mart,2025-11,Sunday,6
+EXP-000356,2025-11-09,Rent,1715.46,Cash,Landlord Transfer,2025-11,Sunday,6
+EXP-000660,2025-11-10,Shopping,134.91,Card,Myntra,2025-11,Monday,0
+EXP-000859,2025-11-10,Groceries,141.12,Upi,BigBasket,2025-11,Monday,0
+EXP-001198,2025-11-11,Food,59.02,Card,Swiggy,2025-11,Tuesday,1
+EXP-000299,2025-11-11,Utilities,89.07,Card,Electricity Board,2025-11,Tuesday,1
+EXP-000551,2025-11-12,Food,53.86,Upi,Cafe Coffee,2025-11,Wednesday,2
+EXP-000247,2025-11-12,Food,48.74,Upi,Swiggy,2025-11,Wednesday,2
+EXP-000203,2025-11-13,Groceries,136.53,Cash,BigBasket,2025-11,Thursday,3
+EXP-001231,2025-11-13,Rent,989.05,Upi,Property Manager,2025-11,Thursday,3
+EXP-000712,2025-11-13,Groceries,125.43,Netbanking,DMart,2025-11,Thursday,3
+EXP-001433,2025-11-14,Groceries,158.36,Upi,Local Mart,2025-11,Friday,4
+EXP-000318,2025-11-14,Travel,286.28,Upi,Fuel Station,2025-11,Friday,4
+EXP-000061,2025-11-14,Shopping,170.6,Upi,Flipkart,2025-11,Friday,4
+EXP-000109,2025-11-15,Travel,144.0,Upi,IRCTC,2025-11,Saturday,5
+EXP-000035,2025-11-15,Food,46.67,Card,Cafe Coffee,2025-11,Saturday,5
+EXP-000490,2025-11-15,Groceries,177.75,Card,DMart,2025-11,Saturday,5
+EXP-000169,2025-11-15,Travel,170.89,Wallet,Uber,2025-11,Saturday,5
+EXP-001463,2025-11-16,Rent,1457.31,Upi,Landlord Transfer,2025-11,Sunday,6
+EXP-000229,2025-11-16,Shopping,422.39,Upi,Amazon,2025-11,Sunday,6
+EXP-000507,2025-11-16,Travel,48.22,Card,Uber,2025-11,Sunday,6
+EXP-001197,2025-11-16,Travel,122.3,Card,Fuel Station,2025-11,Sunday,6
+EXP-000260,2025-11-16,Entertainment,102.14,Card,Gaming Store,2025-11,Sunday,6
+EXP-000189,2025-11-16,Groceries,84.61,Card,DMart,2025-11,Sunday,6
+EXP-000226,2025-11-17,Food,43.54,Upi,Zomato,2025-11,Monday,0
+EXP-001154,2025-11-17,Groceries,112.66,Card,Reliance Fresh,2025-11,Monday,0
+EXP-000155,2025-11-17,Shopping,317.87,Cash,Myntra,2025-11,Monday,0
+EXP-001377,2025-11-18,Food,55.84,Netbanking,Office Canteen,2025-11,Tuesday,1
+EXP-000293,2025-11-18,Shopping,259.37,Card,Amazon,2025-11,Tuesday,1
+EXP-000253,2025-11-19,Food,24.94,Upi,Swiggy,2025-11,Wednesday,2
+EXP-000268,2025-11-20,Food,28.38,Upi,Office Canteen,2025-11,Thursday,3
+EXP-001004,2025-11-20,Shopping,361.92,Upi,Myntra,2025-11,Thursday,3
+EXP-001353,2025-11-20,Rent,1727.56,Upi,Landlord Transfer,2025-11,Thursday,3
+EXP-000522,2025-11-20,Travel,159.36,Wallet,Ola,2025-11,Thursday,3
+EXP-000370,2025-11-20,Groceries,135.11,Upi,Local Mart,2025-11,Thursday,3
+EXP-000957,2025-11-22,Healthcare,437.32,Card,Apollo Pharmacy,2025-11,Saturday,5
+EXP-000879,2025-11-22,Others,54.11,Card,Misc Vendor,2025-11,Saturday,5
+EXP-001487,2025-11-22,Shopping,373.0,Card,Local Store,2025-11,Saturday,5
+EXP-000290,2025-11-22,Food,51.05,Wallet,Cafe Coffee,2025-11,Saturday,5
+EXP-000625,2025-11-23,Healthcare,103.8,Wallet,Apollo Pharmacy,2025-11,Sunday,6
+EXP-001001,2025-11-23,Others,53.99,Wallet,Gift Shop,2025-11,Sunday,6
+EXP-001102,2025-11-23,Food,45.7,Card,Swiggy,2025-11,Sunday,6
+EXP-000361,2025-11-23,Food,48.89,Upi,Cafe Coffee,2025-11,Sunday,6
+EXP-001145,2025-11-23,Utilities,130.02,Upi,Broadband Provider,2025-11,Sunday,6
+EXP-000156,2025-11-24,Education,132.55,Wallet,Coursera,2025-11,Monday,0
+EXP-001305,2025-11-24,Shopping,66.09,Card,Amazon,2025-11,Monday,0
+EXP-000065,2025-11-24,Education,283.79,Netbanking,Coursera,2025-11,Monday,0
+EXP-001224,2025-11-24,Rent,1981.42,Upi,Housing Society,2025-11,Monday,0
+EXP-000945,2025-11-25,Entertainment,169.64,Upi,BookMyShow,2025-11,Tuesday,1
+EXP-000011,2025-11-26,Entertainment,41.65,Netbanking,Netflix,2025-11,Wednesday,2
+EXP-000367,2025-11-26,Food,44.74,Cash,Swiggy,2025-11,Wednesday,2
+EXP-000652,2025-11-26,Food,33.4,Upi,Zomato,2025-11,Wednesday,2
+EXP-000581,2025-11-26,Groceries,123.95,Card,Reliance Fresh,2025-11,Wednesday,2
+EXP-001394,2025-11-27,Entertainment,135.06,Upi,Gaming Store,2025-11,Thursday,3
+EXP-000183,2025-11-28,Groceries,130.23,Cash,DMart,2025-11,Friday,4
+EXP-000698,2025-11-28,Food,42.05,Card,Zomato,2025-11,Friday,4
+EXP-000493,2025-11-28,Shopping,398.54,Upi,Flipkart,2025-11,Friday,4
+EXP-001129,2025-11-28,Others,51.19,Upi,Petty Cash,2025-11,Friday,4
+EXP-000767,2025-11-29,Travel,179.58,Wallet,Uber,2025-11,Saturday,5
+EXP-001114,2025-11-29,Food,53.51,Wallet,Zomato,2025-11,Saturday,5
+EXP-000869,2025-11-30,Travel,140.2,Upi,Uber,2025-11,Sunday,6
+EXP-001140,2025-12-01,Groceries,138.87,Wallet,BigBasket,2025-12,Monday,0
+EXP-000241,2025-12-01,Utilities,198.45,Card,Broadband Provider,2025-12,Monday,0
+EXP-000283,2025-12-01,Rent,1639.65,Upi,Property Manager,2025-12,Monday,0
+EXP-000774,2025-12-01,Shopping,377.88,Upi,Myntra,2025-12,Monday,0
+EXP-000312,2025-12-02,Entertainment,128.51,Upi,Gaming Store,2025-12,Tuesday,1
+EXP-001043,2025-12-02,Groceries,92.87,Cash,DMart,2025-12,Tuesday,1
+EXP-000900,2025-12-02,Food,42.62,Netbanking,Swiggy,2025-12,Tuesday,1
+EXP-001185,2025-12-03,Rent,1570.19,Card,Landlord Transfer,2025-12,Wednesday,2
+EXP-000547,2025-12-03,Utilities,131.78,Wallet,Water Supply,2025-12,Wednesday,2
+EXP-000583,2025-12-04,Shopping,151.61,Upi,Flipkart,2025-12,Thursday,3
+EXP-001125,2025-12-04,Food,61.01,Upi,Office Canteen,2025-12,Thursday,3
+EXP-000525,2025-12-04,Entertainment,160.58,Netbanking,Netflix,2025-12,Thursday,3
+EXP-000870,2025-12-04,Shopping,188.87,Cash,Amazon,2025-12,Thursday,3
+EXP-001182,2025-12-04,Shopping,126.09,Wallet,Local Store,2025-12,Thursday,3
+EXP-000233,2025-12-05,Food,74.85,Upi,Cafe Coffee,2025-12,Friday,4
+EXP-000469,2025-12-05,Entertainment,130.55,Upi,Spotify,2025-12,Friday,4
+EXP-001214,2025-12-07,Food,37.81,Card,Swiggy,2025-12,Sunday,6
+EXP-001367,2025-12-08,Groceries,40.1,Wallet,DMart,2025-12,Monday,0
+EXP-000269,2025-12-08,Healthcare,329.97,Upi,Apollo Pharmacy,2025-12,Monday,0
+EXP-000013,2025-12-08,Travel,229.29,Card,IRCTC,2025-12,Monday,0
+EXP-001010,2025-12-09,Food,38.46,Upi,Swiggy,2025-12,Tuesday,1
+EXP-001430,2025-12-09,Rent,1665.16,Upi,Property Manager,2025-12,Tuesday,1
+EXP-001261,2025-12-09,Food,71.89,Card,Zomato,2025-12,Tuesday,1
+EXP-001432,2025-12-09,Education,474.01,Cash,Udemy,2025-12,Tuesday,1
+EXP-001235,2025-12-10,Food,14.01,Card,Zomato,2025-12,Wednesday,2
+EXP-000208,2025-12-10,Groceries,117.35,Upi,DMart,2025-12,Wednesday,2
+EXP-000932,2025-12-11,Food,44.69,Upi,Cafe Coffee,2025-12,Thursday,3
+EXP-000298,2025-12-12,Groceries,157.73,Upi,BigBasket,2025-12,Friday,4
+EXP-000372,2025-12-12,Shopping,232.72,Card,Local Store,2025-12,Friday,4
+EXP-001044,2025-12-12,Entertainment,88.19,Wallet,Netflix,2025-12,Friday,4
+EXP-000140,2025-12-12,Utilities,106.61,Card,Broadband Provider,2025-12,Friday,4
+EXP-000314,2025-12-12,Rent,1355.79,Upi,Property Manager,2025-12,Friday,4
+EXP-000780,2025-12-13,Rent,1330.86,Upi,Housing Society,2025-12,Saturday,5
+EXP-000194,2025-12-13,Others,61.91,Wallet,Petty Cash,2025-12,Saturday,5
+EXP-000824,2025-12-13,Groceries,111.53,Cash,Local Mart,2025-12,Saturday,5
+EXP-001483,2025-12-13,Shopping,352.48,Upi,Myntra,2025-12,Saturday,5
+EXP-000906,2025-12-14,Groceries,125.52,Cash,Local Mart,2025-12,Sunday,6
+EXP-000386,2025-12-14,Travel,186.38,Upi,IRCTC,2025-12,Sunday,6
+EXP-001149,2025-12-14,Groceries,167.66,Upi,DMart,2025-12,Sunday,6
+EXP-000596,2025-12-17,Shopping,176.16,Card,Flipkart,2025-12,Wednesday,2
+EXP-000354,2025-12-17,Travel,150.41,Netbanking,Fuel Station,2025-12,Wednesday,2
+EXP-000694,2025-12-17,Unknown,47.17,Upi,Cafe Coffee,2025-12,Wednesday,2
+EXP-000541,2025-12-17,Food,32.19,Card,Zomato,2025-12,Wednesday,2
+EXP-001111,2025-12-17,Rent,1792.97,Upi,Housing Society,2025-12,Wednesday,2
+EXP-000273,2025-12-17,Rent,1947.73,Netbanking,Landlord Transfer,2025-12,Wednesday,2
+EXP-000881,2025-12-17,Food,44.18,Upi,Zomato,2025-12,Wednesday,2
+EXP-000152,2025-12-18,Entertainment,183.74,Upi,BookMyShow,2025-12,Thursday,3
+EXP-000518,2025-12-19,Others,50.09,Cash,Petty Cash,2025-12,Friday,4
+EXP-000433,2025-12-20,Rent,1915.48,Wallet,Landlord Transfer,2025-12,Saturday,5
+EXP-000230,2025-12-20,Healthcare,372.64,Card,Diagnostic Lab,2025-12,Saturday,5
+EXP-000873,2025-12-20,Travel,305.48,Cash,IRCTC,2025-12,Saturday,5
+EXP-001348,2025-12-20,Groceries,97.52,Upi,Local Mart,2025-12,Saturday,5
+EXP-000279,2025-12-21,Entertainment,141.62,Wallet,Netflix,2025-12,Sunday,6
+EXP-000659,2025-12-21,Groceries,148.26,Upi,Local Mart,2025-12,Sunday,6
+EXP-000286,2025-12-22,Unknown,121.26,Netbanking,Local Mart,2025-12,Monday,0
+EXP-000272,2025-12-23,Rent,1659.46,Netbanking,Landlord Transfer,2025-12,Tuesday,1
+EXP-001441,2025-12-24,Entertainment,209.24,Upi,BookMyShow,2025-12,Wednesday,2
+EXP-001181,2025-12-24,Others,83.22,Upi,Gift Shop,2025-12,Wednesday,2
+EXP-000098,2025-12-25,Groceries,163.64,Wallet,DMart,2025-12,Thursday,3
+EXP-000428,2025-12-25,Healthcare,441.57,Upi,Diagnostic Lab,2025-12,Thursday,3
+EXP-000008,2025-12-26,Food,68.6,Upi,Zomato,2025-12,Friday,4
+EXP-000479,2025-12-26,Utilities,182.13,Card,Water Supply,2025-12,Friday,4
+EXP-000737,2025-12-26,Groceries,32.93,Card,Reliance Fresh,2025-12,Friday,4
+EXP-000628,2025-12-26,Utilities,180.22,Cash,Broadband Provider,2025-12,Friday,4
+EXP-000320,2025-12-27,Utilities,65.28,Cash,Broadband Provider,2025-12,Saturday,5
+EXP-000276,2025-12-27,Shopping,225.44,Cash,Amazon,2025-12,Saturday,5
+EXP-000378,2025-12-27,Travel,31.7,Upi,Uber,2025-12,Saturday,5
+EXP-001362,2025-12-28,Rent,1331.1,Upi,Property Manager,2025-12,Sunday,6
+EXP-000443,2025-12-28,Shopping,247.42,Upi,Flipkart,2025-12,Sunday,6
+EXP-000046,2025-12-29,Groceries,32.24,Card,Reliance Fresh,2025-12,Monday,0
+EXP-001165,2025-12-29,Education,364.21,Card,Training Center,2025-12,Monday,0
+EXP-000089,2025-12-30,Groceries,116.5,Wallet,Local Mart,2025-12,Tuesday,1
+EXP-001466,2025-12-30,Rent,1173.92,Upi,Landlord Transfer,2025-12,Tuesday,1
+EXP-001054,2025-12-30,Groceries,107.64,Netbanking,Local Mart,2025-12,Tuesday,1
+EXP-000154,2025-12-31,Groceries,162.63,Upi,Local Mart,2025-12,Wednesday,2
+EXP-000658,2025-12-31,Travel,123.0,Card,IRCTC,2025-12,Wednesday,2
+EXP-001068,2025-12-31,Education,364.47,Netbanking,Coursera,2025-12,Wednesday,2
+EXP-001107,2025-12-31,Others,59.27,Netbanking,Petty Cash,2025-12,Wednesday,2
+EXP-001095,2026-01-01,Food,27.52,Cash,Office Canteen,2026-01,Thursday,3
+EXP-000345,2026-01-01,Others,98.17,Card,Petty Cash,2026-01,Thursday,3
+EXP-001151,2026-01-01,Utilities,105.3,Card,Water Supply,2026-01,Thursday,3
+EXP-001275,2026-01-01,Food,72.59,Card,Office Canteen,2026-01,Thursday,3
+EXP-001075,2026-01-01,Travel,252.83,Upi,Fuel Station,2026-01,Thursday,3
+EXP-000246,2026-01-02,Shopping,183.63,Cash,Amazon,2026-01,Friday,4
+EXP-000125,2026-01-02,Food,66.16,Upi,Zomato,2026-01,Friday,4
+EXP-000029,2026-01-03,Others,52.44,Card,Misc Vendor,2026-01,Saturday,5
+EXP-000497,2026-01-03,Travel,237.78,Upi,IRCTC,2026-01,Saturday,5
+EXP-001278,2026-01-03,Groceries,88.79,Wallet,BigBasket,2026-01,Saturday,5
+EXP-000979,2026-01-03,Shopping,268.61,Cash,Myntra,2026-01,Saturday,5
+EXP-000529,2026-01-04,Groceries,38.73,Wallet,BigBasket,2026-01,Sunday,6
+EXP-000817,2026-01-04,Entertainment,213.32,Upi,Netflix,2026-01,Sunday,6
+EXP-001422,2026-01-04,Others,89.18,Cash,Gift Shop,2026-01,Sunday,6
+EXP-001304,2026-01-05,Travel,121.68,Upi,Fuel Station,2026-01,Monday,0
+EXP-000905,2026-01-05,Groceries,128.9,Upi,Local Mart,2026-01,Monday,0
+EXP-000642,2026-01-05,Rent,1766.07,Upi,Housing Society,2026-01,Monday,0
+EXP-000639,2026-01-06,Utilities,146.72,Upi,Water Supply,2026-01,Tuesday,1
+EXP-000411,2026-01-06,Groceries,142.93,Cash,Reliance Fresh,2026-01,Tuesday,1
+EXP-000486,2026-01-07,Travel,191.6,Card,Fuel Station,2026-01,Wednesday,2
+EXP-000166,2026-01-08,Healthcare,429.55,Card,Clinic,2026-01,Thursday,3
+EXP-001128,2026-01-08,Entertainment,148.59,Card,Spotify,2026-01,Thursday,3
+EXP-001277,2026-01-08,Rent,1018.08,Upi,Housing Society,2026-01,Thursday,3
+EXP-001032,2026-01-08,Rent,1573.83,Upi,Housing Society,2026-01,Thursday,3
+EXP-000271,2026-01-08,Groceries,134.84,Cash,DMart,2026-01,Thursday,3
+EXP-001071,2026-01-09,Groceries,95.13,Upi,Reliance Fresh,2026-01,Friday,4
+EXP-000899,2026-01-09,Groceries,154.15,Cash,BigBasket,2026-01,Friday,4
+EXP-000436,2026-01-09,Rent,988.09,Netbanking,Landlord Transfer,2026-01,Friday,4
+EXP-001146,2026-01-09,Shopping,177.61,Cash,Amazon,2026-01,Friday,4
+EXP-001313,2026-01-10,Shopping,389.46,Card,Local Store,2026-01,Saturday,5
+EXP-000668,2026-01-10,Food,51.97,Netbanking,Office Canteen,2026-01,Saturday,5
+EXP-001390,2026-01-10,Groceries,145.17,Wallet,DMart,2026-01,Saturday,5
+EXP-000916,2026-01-11,Others,79.51,Upi,Petty Cash,2026-01,Sunday,6
+EXP-000255,2026-01-11,Rent,1428.37,Upi,Housing Society,2026-01,Sunday,6
+EXP-000794,2026-01-11,Entertainment,185.38,Upi,Spotify,2026-01,Sunday,6
+EXP-000195,2026-01-11,Groceries,71.4,Upi,BigBasket,2026-01,Sunday,6
+EXP-001413,2026-01-12,Utilities,167.11,Card,Electricity Board,2026-01,Monday,0
+EXP-000329,2026-01-12,Travel,94.41,Upi,IRCTC,2026-01,Monday,0
+EXP-000609,2026-01-12,Utilities,190.9,Card,Broadband Provider,2026-01,Monday,0
+EXP-000403,2026-01-12,Groceries,44.21,Upi,Reliance Fresh,2026-01,Monday,0
+EXP-000864,2026-01-13,Shopping,132.25,Upi,Amazon,2026-01,Tuesday,1
+EXP-000706,2026-01-13,Shopping,237.37,Upi,Amazon,2026-01,Tuesday,1
+EXP-000535,2026-01-13,Rent,973.59,Upi,Housing Society,2026-01,Tuesday,1
+EXP-000615,2026-01-13,Education,383.31,Card,Book Store,2026-01,Tuesday,1
+EXP-001225,2026-01-14,Others,54.84,Wallet,Donation,2026-01,Wednesday,2
+EXP-000300,2026-01-14,Food,44.4,Wallet,Swiggy,2026-01,Wednesday,2
+EXP-000394,2026-01-15,Rent,1139.42,Upi,Housing Society,2026-01,Thursday,3
+EXP-001035,2026-01-15,Groceries,194.49,Cash,Local Mart,2026-01,Thursday,3
+EXP-001451,2026-01-15,Healthcare,166.85,Upi,Clinic,2026-01,Thursday,3
+EXP-000872,2026-01-15,Shopping,265.38,Upi,Amazon,2026-01,Thursday,3
+EXP-000359,2026-01-15,Travel,185.59,Upi,Uber,2026-01,Thursday,3
+EXP-000059,2026-01-15,Education,559.15,Netbanking,Training Center,2026-01,Thursday,3
+EXP-000342,2026-01-15,Others,101.93,Card,Petty Cash,2026-01,Thursday,3
+EXP-000006,2026-01-16,Education,517.63,Wallet,Training Center,2026-01,Friday,4
+EXP-001243,2026-01-16,Food,52.52,Upi,Office Canteen,2026-01,Friday,4
+EXP-000882,2026-01-16,Others,95.52,Upi,Donation,2026-01,Friday,4
+EXP-000057,2026-01-17,Others,44.77,Upi,Misc Vendor,2026-01,Saturday,5
+EXP-000527,2026-01-17,Education,350.08,Unknown,Training Center,2026-01,Saturday,5
+EXP-001045,2026-01-18,Food,40.5,Card,Swiggy,2026-01,Sunday,6
+EXP-000633,2026-01-18,Groceries,70.43,Card,Local Mart,2026-01,Sunday,6
+EXP-000054,2026-01-19,Entertainment,26.58,Netbanking,BookMyShow,2026-01,Monday,0
+EXP-000987,2026-01-19,Food,42.79,Card,Swiggy,2026-01,Monday,0
+EXP-001251,2026-01-19,Groceries,157.35,Upi,Local Mart,2026-01,Monday,0
+EXP-000251,2026-01-19,Groceries,162.25,Netbanking,Reliance Fresh,2026-01,Monday,0
+EXP-000781,2026-01-19,Groceries,132.11,Cash,DMart,2026-01,Monday,0
+EXP-000878,2026-01-19,Groceries,137.62,Upi,Local Mart,2026-01,Monday,0
+EXP-000884,2026-01-20,Food,72.28,Card,Swiggy,2026-01,Tuesday,1
+EXP-001006,2026-01-20,Others,92.26,Upi,Petty Cash,2026-01,Tuesday,1
+EXP-000186,2026-01-20,Groceries,164.91,Upi,DMart,2026-01,Tuesday,1
+EXP-000711,2026-01-22,Shopping,195.51,Upi,Amazon,2026-01,Thursday,3
+EXP-000603,2026-01-22,Utilities,217.39,Upi,Electricity Board,2026-01,Thursday,3
+EXP-001012,2026-01-24,Others,59.56,Upi,Misc Vendor,2026-01,Saturday,5
+EXP-000648,2026-01-24,Utilities,192.44,Wallet,Water Supply,2026-01,Saturday,5
+EXP-001205,2026-01-24,Food,60.56,Upi,Zomato,2026-01,Saturday,5
+EXP-000943,2026-01-25,Healthcare,188.23,Card,Diagnostic Lab,2026-01,Sunday,6
+EXP-000937,2026-01-25,Groceries,135.94,Card,Local Mart,2026-01,Sunday,6
+EXP-000022,2026-01-25,Food,57.75,Upi,Swiggy,2026-01,Sunday,6
+EXP-000927,2026-01-26,Travel,186.16,Wallet,Fuel Station,2026-01,Monday,0
+EXP-000353,2026-01-26,Shopping,188.47,Upi,Flipkart,2026-01,Monday,0
+EXP-001052,2026-01-26,Food,19.14,Upi,Swiggy,2026-01,Monday,0
+EXP-001187,2026-01-26,Education,538.92,Upi,Udemy,2026-01,Monday,0
+EXP-000776,2026-01-27,Rent,1822.87,Unknown,Property Manager,2026-01,Tuesday,1
+EXP-001419,2026-01-28,Entertainment,106.0,Wallet,Gaming Store,2026-01,Wednesday,2
+EXP-000622,2026-01-29,Groceries,128.26,Cash,DMart,2026-01,Thursday,3
+EXP-000509,2026-01-30,Travel,115.86,Upi,IRCTC,2026-01,Friday,4
+EXP-001179,2026-01-30,Utilities,135.86,Card,Broadband Provider,2026-01,Friday,4
+EXP-001297,2026-02-01,Rent,1522.37,Card,Property Manager,2026-02,Sunday,6
+EXP-000127,2026-02-01,Food,75.15,Netbanking,Cafe Coffee,2026-02,Sunday,6
+EXP-001496,2026-02-01,Entertainment,77.54,Card,Netflix,2026-02,Sunday,6
+EXP-000124,2026-02-01,Shopping,127.99,Netbanking,Flipkart,2026-02,Sunday,6
+EXP-000472,2026-02-01,Education,303.08,Cash,Udemy,2026-02,Sunday,6
+EXP-001240,2026-02-01,Rent,1466.99,Wallet,Property Manager,2026-02,Sunday,6
+EXP-000302,2026-02-01,Shopping,94.45,Netbanking,Flipkart,2026-02,Sunday,6
+EXP-000383,2026-02-01,Entertainment,134.98,Card,Netflix,2026-02,Sunday,6
+EXP-000215,2026-02-01,Rent,1004.38,Upi,Landlord Transfer,2026-02,Sunday,6
+EXP-000405,2026-02-02,Entertainment,214.21,Upi,Netflix,2026-02,Monday,0
+EXP-000454,2026-02-03,Others,55.98,Wallet,Donation,2026-02,Tuesday,1
+EXP-000677,2026-02-03,Food,67.6,Upi,Zomato,2026-02,Tuesday,1
+EXP-000191,2026-02-03,Travel,94.69,Cash,IRCTC,2026-02,Tuesday,1
+EXP-000858,2026-02-03,Shopping,317.85,Upi,Myntra,2026-02,Tuesday,1
+EXP-000788,2026-02-04,Groceries,153.09,Card,Local Mart,2026-02,Wednesday,2
+EXP-000584,2026-02-04,Travel,227.05,Netbanking,Uber,2026-02,Wednesday,2
+EXP-000693,2026-02-04,Groceries,135.66,Upi,BigBasket,2026-02,Wednesday,2
+EXP-000589,2026-02-04,Entertainment,157.15,Upi,Netflix,2026-02,Wednesday,2
+EXP-000331,2026-02-05,Travel,265.15,Card,Ola,2026-02,Thursday,3
+EXP-001131,2026-02-05,Utilities,149.42,Card,Electricity Board,2026-02,Thursday,3
+EXP-000341,2026-02-06,Groceries,61.08,Upi,Reliance Fresh,2026-02,Friday,4
+EXP-000391,2026-02-06,Utilities,188.71,Netbanking,Electricity Board,2026-02,Friday,4
+EXP-000779,2026-02-06,Travel,80.09,Upi,Ola,2026-02,Friday,4
+EXP-000597,2026-02-07,Education,532.53,Card,Training Center,2026-02,Saturday,5
+EXP-000426,2026-02-07,Food,65.51,Card,Office Canteen,2026-02,Saturday,5
+EXP-000366,2026-02-07,Shopping,139.49,Upi,Flipkart,2026-02,Saturday,5
+EXP-000020,2026-02-07,Food,68.07,Card,Swiggy,2026-02,Saturday,5
+EXP-001116,2026-02-07,Groceries,194.13,Wallet,Reliance Fresh,2026-02,Saturday,5
+EXP-001402,2026-02-08,Groceries,169.62,Upi,Reliance Fresh,2026-02,Sunday,6
+EXP-000362,2026-02-08,Entertainment,119.87,Upi,BookMyShow,2026-02,Sunday,6
+EXP-001403,2026-02-08,Entertainment,107.08,Upi,Gaming Store,2026-02,Sunday,6
+EXP-000560,2026-02-09,Entertainment,67.84,Cash,BookMyShow,2026-02,Monday,0
+EXP-000629,2026-02-09,Education,405.62,Card,Training Center,2026-02,Monday,0
+EXP-001437,2026-02-10,Food,74.93,Upi,Cafe Coffee,2026-02,Tuesday,1
+EXP-001148,2026-02-10,Healthcare,369.66,Wallet,Apollo Pharmacy,2026-02,Tuesday,1
+EXP-001407,2026-02-10,Food,72.05,Upi,Office Canteen,2026-02,Tuesday,1
+EXP-000974,2026-02-10,Groceries,63.82,Card,Local Mart,2026-02,Tuesday,1
+EXP-000640,2026-02-10,Travel,224.43,Upi,Uber,2026-02,Tuesday,1
+EXP-001228,2026-02-11,Others,47.57,Wallet,Petty Cash,2026-02,Wednesday,2
+EXP-001023,2026-02-11,Food,60.88,Upi,Zomato,2026-02,Wednesday,2
+EXP-000073,2026-02-11,Travel,84.95,Card,Fuel Station,2026-02,Wednesday,2
+EXP-000688,2026-02-11,Entertainment,141.14,Upi,BookMyShow,2026-02,Wednesday,2
+EXP-000082,2026-02-11,Travel,180.03,Cash,Fuel Station,2026-02,Wednesday,2
+EXP-001369,2026-02-12,Shopping,255.95,Cash,Amazon,2026-02,Thursday,3
+EXP-000132,2026-02-12,Shopping,390.86,Upi,Local Store,2026-02,Thursday,3
+EXP-001315,2026-02-12,Shopping,393.77,Upi,Flipkart,2026-02,Thursday,3
+EXP-000451,2026-02-14,Shopping,90.56,Upi,Amazon,2026-02,Saturday,5
+EXP-000559,2026-02-14,Groceries,120.36,Upi,Reliance Fresh,2026-02,Saturday,5
+EXP-000248,2026-02-15,Education,421.22,Upi,Book Store,2026-02,Sunday,6
+EXP-000090,2026-02-16,Food,23.94,Card,Swiggy,2026-02,Monday,0
+EXP-000081,2026-02-17,Travel,126.06,Cash,IRCTC,2026-02,Tuesday,1
+EXP-000258,2026-02-17,Food,32.53,Netbanking,Swiggy,2026-02,Tuesday,1
+EXP-000832,2026-02-17,Groceries,130.08,Card,Reliance Fresh,2026-02,Tuesday,1
+EXP-001327,2026-02-18,Food,40.55,Upi,Zomato,2026-02,Wednesday,2
+EXP-000877,2026-02-19,Rent,1713.72,Upi,Property Manager,2026-02,Thursday,3
+EXP-000200,2026-02-20,Travel,182.7,Upi,Uber,2026-02,Friday,4
+EXP-000751,2026-02-21,Groceries,122.72,Netbanking,BigBasket,2026-02,Saturday,5
+EXP-001039,2026-02-21,Travel,269.28,Upi,IRCTC,2026-02,Saturday,5
+EXP-001492,2026-02-22,Shopping,325.11,Card,Amazon,2026-02,Sunday,6
+EXP-000586,2026-02-22,Groceries,135.97,Wallet,Local Mart,2026-02,Sunday,6
+EXP-000746,2026-02-23,Utilities,116.87,Upi,Water Supply,2026-02,Monday,0
+EXP-001190,2026-02-23,Food,73.33,Card,Zomato,2026-02,Monday,0
+EXP-001316,2026-02-25,Food,15.68,Upi,Zomato,2026-02,Wednesday,2
+EXP-000941,2026-02-26,Education,203.29,Upi,Udemy,2026-02,Thursday,3
+EXP-001425,2026-02-26,Healthcare,288.57,Upi,Apollo Pharmacy,2026-02,Thursday,3
+EXP-000812,2026-02-26,Travel,287.58,Wallet,IRCTC,2026-02,Thursday,3
+EXP-000710,2026-02-27,Healthcare,269.63,Card,Apollo Pharmacy,2026-02,Friday,4
+EXP-001103,2026-02-27,Travel,186.3,Cash,Ola,2026-02,Friday,4
+EXP-001002,2026-02-28,Shopping,291.27,Card,Flipkart,2026-02,Saturday,5
+EXP-001047,2026-02-28,Food,60.93,Card,Office Canteen,2026-02,Saturday,5
+EXP-000306,2026-03-01,Food,56.81,Cash,Cafe Coffee,2026-03,Sunday,6
+EXP-000771,2026-03-01,Food,48.48,Card,Cafe Coffee,2026-03,Sunday,6
+EXP-000579,2026-03-01,Shopping,229.32,Upi,Local Store,2026-03,Sunday,6
+EXP-000016,2026-03-01,Unknown,154.77,Upi,Electricity Board,2026-03,Sunday,6
+EXP-000826,2026-03-01,Food,22.04,Netbanking,Cafe Coffee,2026-03,Sunday,6
+EXP-000594,2026-03-01,Utilities,167.64,Upi,Broadband Provider,2026-03,Sunday,6
+EXP-000338,2026-03-02,Travel,199.53,Upi,IRCTC,2026-03,Monday,0
+EXP-001088,2026-03-02,Rent,1006.14,Cash,Landlord Transfer,2026-03,Monday,0
+EXP-001211,2026-03-02,Food,18.02,Wallet,Swiggy,2026-03,Monday,0
+EXP-001288,2026-03-03,Food,78.62,Netbanking,Office Canteen,2026-03,Tuesday,1
+EXP-000485,2026-03-03,Groceries,35.01,Wallet,DMart,2026-03,Tuesday,1
+EXP-001289,2026-03-03,Shopping,343.87,Card,Amazon,2026-03,Tuesday,1
+EXP-000202,2026-03-04,Food,49.45,Netbanking,Cafe Coffee,2026-03,Wednesday,2
+EXP-000598,2026-03-04,Food,35.4,Netbanking,Zomato,2026-03,Wednesday,2
+EXP-001282,2026-03-04,Groceries,78.95,Upi,Local Mart,2026-03,Wednesday,2
+EXP-001412,2026-03-05,Utilities,126.43,Wallet,Broadband Provider,2026-03,Thursday,3
+EXP-001156,2026-03-05,Shopping,285.04,Card,Amazon,2026-03,Thursday,3
+EXP-000505,2026-03-06,Utilities,190.31,Card,Broadband Provider,2026-03,Friday,4
+EXP-001290,2026-03-06,Utilities,181.75,Card,Electricity Board,2026-03,Friday,4
+EXP-001272,2026-03-06,Utilities,174.72,Card,Broadband Provider,2026-03,Friday,4
+EXP-001166,2026-03-07,Rent,1449.84,Wallet,Property Manager,2026-03,Saturday,5
+EXP-000103,2026-03-07,Food,75.86,Cash,Swiggy,2026-03,Saturday,5
+EXP-001016,2026-03-07,Others,77.77,Upi,Petty Cash,2026-03,Saturday,5
+EXP-000850,2026-03-07,Healthcare,357.46,Cash,Apollo Pharmacy,2026-03,Saturday,5
+EXP-001232,2026-03-08,Healthcare,422.4,Card,Apollo Pharmacy,2026-03,Sunday,6
+EXP-000680,2026-03-08,Shopping,262.63,Card,Flipkart,2026-03,Sunday,6
+EXP-001199,2026-03-08,Rent,1427.99,Upi,Landlord Transfer,2026-03,Sunday,6
+EXP-000441,2026-03-08,Food,49.94,Upi,Zomato,2026-03,Sunday,6
+EXP-001360,2026-03-08,Healthcare,234.83,Netbanking,Clinic,2026-03,Sunday,6
+EXP-000128,2026-03-08,Shopping,169.28,Upi,Flipkart,2026-03,Sunday,6
+EXP-001494,2026-03-09,Food,25.23,Upi,Swiggy,2026-03,Monday,0
+EXP-001478,2026-03-09,Utilities,221.7,Upi,Water Supply,2026-03,Monday,0
+EXP-000841,2026-03-09,Entertainment,87.99,Card,Netflix,2026-03,Monday,0
+EXP-001318,2026-03-09,Groceries,73.92,Upi,DMart,2026-03,Monday,0
+EXP-000946,2026-03-10,Travel,237.45,Card,IRCTC,2026-03,Tuesday,1
+EXP-001427,2026-03-10,Travel,194.02,Cash,Fuel Station,2026-03,Tuesday,1
+EXP-001202,2026-03-10,Food,31.85,Upi,Swiggy,2026-03,Tuesday,1
+EXP-000550,2026-03-10,Rent,1139.14,Card,Landlord Transfer,2026-03,Tuesday,1
+EXP-001499,2026-03-10,Food,58.76,Unknown,Office Canteen,2026-03,Tuesday,1
+EXP-001212,2026-03-11,Groceries,95.14,Upi,DMart,2026-03,Wednesday,2
+EXP-000874,2026-03-11,Shopping,161.84,Upi,Local Store,2026-03,Wednesday,2
+EXP-001135,2026-03-12,Entertainment,30.5,Upi,Netflix,2026-03,Thursday,3
+EXP-000056,2026-03-12,Shopping,191.36,Upi,Local Store,2026-03,Thursday,3
+EXP-000702,2026-03-12,Groceries,149.32,Card,Reliance Fresh,2026-03,Thursday,3
+EXP-001267,2026-03-12,Groceries,120.35,Card,Reliance Fresh,2026-03,Thursday,3
+EXP-000393,2026-03-12,Unknown,141.11,Card,Broadband Provider,2026-03,Thursday,3
+EXP-000542,2026-03-13,Groceries,135.06,Wallet,BigBasket,2026-03,Friday,4
+EXP-000936,2026-03-13,Healthcare,351.47,Upi,Apollo Pharmacy,2026-03,Friday,4
+EXP-000113,2026-03-13,Shopping,200.53,Card,Amazon,2026-03,Friday,4
+EXP-001053,2026-03-13,Shopping,343.21,Upi,Flipkart,2026-03,Friday,4
+EXP-001242,2026-03-13,Education,344.02,Cash,Udemy,2026-03,Friday,4
+EXP-001357,2026-03-14,Utilities,187.87,Card,Electricity Board,2026-03,Saturday,5
+EXP-001073,2026-03-14,Food,44.48,Cash,Office Canteen,2026-03,Saturday,5
+EXP-000789,2026-03-14,Food,51.12,Card,Swiggy,2026-03,Saturday,5
+EXP-000800,2026-03-15,Rent,1902.81,Wallet,Property Manager,2026-03,Sunday,6
+EXP-000929,2026-03-16,Rent,1717.93,Cash,Housing Society,2026-03,Monday,0
+EXP-000577,2026-03-16,Shopping,160.17,Upi,Flipkart,2026-03,Monday,0
+EXP-000442,2026-03-17,Utilities,215.31,Card,Broadband Provider,2026-03,Tuesday,1
+EXP-000316,2026-03-17,Food,77.27,Upi,Zomato,2026-03,Tuesday,1
+EXP-000382,2026-03-18,Groceries,150.06,Upi,BigBasket,2026-03,Wednesday,2
+EXP-000328,2026-03-18,Travel,92.24,Wallet,IRCTC,2026-03,Wednesday,2
+EXP-000675,2026-03-18,Utilities,163.91,Cash,Electricity Board,2026-03,Wednesday,2
+EXP-000764,2026-03-18,Rent,1527.04,Wallet,Property Manager,2026-03,Wednesday,2
+EXP-000728,2026-03-19,Food,12.7,Card,Swiggy,2026-03,Thursday,3
+EXP-000822,2026-03-19,Groceries,173.64,Upi,DMart,2026-03,Thursday,3
+EXP-001365,2026-03-19,Travel,241.63,Upi,Ola,2026-03,Thursday,3
+EXP-000335,2026-03-19,Education,622.93,Upi,Book Store,2026-03,Thursday,3
+EXP-000624,2026-03-20,Utilities,144.1,Upi,Water Supply,2026-03,Friday,4
+EXP-001321,2026-03-20,Rent,1618.35,Cash,Housing Society,2026-03,Friday,4
+EXP-000423,2026-03-21,Travel,297.87,Card,Ola,2026-03,Saturday,5
+EXP-000337,2026-03-21,Education,390.12,Card,Udemy,2026-03,Saturday,5
+EXP-000478,2026-03-22,Groceries,36.16,Netbanking,Local Mart,2026-03,Sunday,6
+EXP-000102,2026-03-22,Entertainment,91.0,Upi,Spotify,2026-03,Sunday,6
+EXP-001475,2026-03-22,Shopping,163.23,Card,Flipkart,2026-03,Sunday,6
+EXP-001306,2026-03-22,Shopping,97.19,Netbanking,Local Store,2026-03,Sunday,6
+EXP-001471,2026-03-23,Shopping,140.01,Card,Myntra,2026-03,Monday,0
+EXP-000259,2026-03-23,Food,77.2,Cash,Swiggy,2026-03,Monday,0
+EXP-000631,2026-03-23,Food,57.91,Cash,Office Canteen,2026-03,Monday,0
+EXP-000496,2026-03-23,Shopping,131.04,Wallet,Myntra,2026-03,Monday,0
+EXP-000240,2026-03-23,Rent,1230.93,Upi,Property Manager,2026-03,Monday,0
+EXP-001113,2026-03-23,Others,58.5,Unknown,Donation,2026-03,Monday,0
+EXP-001022,2026-03-24,Utilities,132.94,Upi,Water Supply,2026-03,Tuesday,1
+EXP-001048,2026-03-24,Shopping,294.28,Card,Amazon,2026-03,Tuesday,1
+EXP-000055,2026-03-24,Rent,1374.55,Card,Landlord Transfer,2026-03,Tuesday,1
+EXP-001206,2026-03-25,Groceries,114.39,Card,DMart,2026-03,Wednesday,2
+EXP-000553,2026-03-25,Groceries,131.03,Wallet,BigBasket,2026-03,Wednesday,2
+EXP-000484,2026-03-25,Food,55.28,Card,Office Canteen,2026-03,Wednesday,2
+EXP-001371,2026-03-26,Groceries,102.86,Wallet,Reliance Fresh,2026-03,Thursday,3
+EXP-000242,2026-03-27,Travel,195.92,Unknown,IRCTC,2026-03,Friday,4
+EXP-000995,2026-03-27,Shopping,289.72,Upi,Local Store,2026-03,Friday,4
+EXP-000536,2026-03-27,Groceries,172.45,Wallet,Reliance Fresh,2026-03,Friday,4
+EXP-000173,2026-03-27,Utilities,93.45,Card,Water Supply,2026-03,Friday,4
+EXP-001188,2026-03-28,Shopping,293.34,Netbanking,Amazon,2026-03,Saturday,5
+EXP-000087,2026-03-28,Groceries,126.87,Card,DMart,2026-03,Saturday,5
+EXP-000058,2026-03-28,Rent,1353.62,Cash,Landlord Transfer,2026-03,Saturday,5
+EXP-001083,2026-03-28,Entertainment,172.57,Upi,BookMyShow,2026-03,Saturday,5
+EXP-000325,2026-03-28,Education,304.36,Cash,Training Center,2026-03,Saturday,5
+EXP-001163,2026-03-29,Groceries,106.06,Wallet,Local Mart,2026-03,Sunday,6
+EXP-000568,2026-03-29,Rent,1055.22,Wallet,Housing Society,2026-03,Sunday,6
+EXP-000343,2026-03-30,Shopping,267.63,Cash,Amazon,2026-03,Monday,0
+EXP-000045,2026-03-30,Groceries,142.89,Netbanking,BigBasket,2026-03,Monday,0
+EXP-001248,2026-03-30,Entertainment,143.3,Upi,Spotify,2026-03,Monday,0
+EXP-000546,2026-03-31,Groceries,71.36,Upi,Reliance Fresh,2026-03,Tuesday,1
+EXP-000718,2026-03-31,Utilities,139.78,Card,Broadband Provider,2026-03,Tuesday,1
+EXP-001361,2026-03-31,Travel,208.35,Upi,IRCTC,2026-03,Tuesday,1
+EXP-000440,2026-04-01,Shopping,264.39,Upi,Myntra,2026-04,Wednesday,2
+EXP-000432,2026-04-01,Entertainment,151.97,Upi,Gaming Store,2026-04,Wednesday,2
+EXP-000578,2026-04-02,Food,79.07,Cash,Swiggy,2026-04,Thursday,3
+EXP-000121,2026-04-02,Others,69.93,Upi,Petty Cash,2026-04,Thursday,3
+EXP-000339,2026-04-02,Entertainment,143.27,Cash,Netflix,2026-04,Thursday,3
+EXP-000471,2026-04-02,Healthcare,328.6,Card,Clinic,2026-04,Thursday,3
+EXP-001026,2026-04-03,Rent,1682.24,Upi,Landlord Transfer,2026-04,Friday,4
+EXP-000651,2026-04-03,Utilities,200.65,Upi,Water Supply,2026-04,Friday,4
+EXP-000461,2026-04-03,Utilities,224.17,Card,Broadband Provider,2026-04,Friday,4
+EXP-000387,2026-04-03,Groceries,37.25,Netbanking,BigBasket,2026-04,Friday,4
+EXP-000601,2026-04-03,Groceries,165.14,Card,BigBasket,2026-04,Friday,4
+EXP-001274,2026-04-03,Utilities,167.88,Upi,Water Supply,2026-04,Friday,4
+EXP-000427,2026-04-03,Groceries,156.02,Upi,Reliance Fresh,2026-04,Friday,4
+EXP-000896,2026-04-04,Rent,862.77,Wallet,Housing Society,2026-04,Saturday,5
+EXP-000671,2026-04-04,Groceries,109.04,Card,DMart,2026-04,Saturday,5
+EXP-001343,2026-04-05,Travel,51.12,Upi,Fuel Station,2026-04,Sunday,6
+EXP-001337,2026-04-05,Groceries,85.23,Cash,BigBasket,2026-04,Sunday,6
+EXP-001101,2026-04-05,Utilities,141.51,Netbanking,Electricity Board,2026-04,Sunday,6
+EXP-001328,2026-04-05,Food,11.71,Upi,Swiggy,2026-04,Sunday,6
+EXP-000495,2026-04-06,Travel,241.69,Card,Fuel Station,2026-04,Monday,0
+EXP-000634,2026-04-07,Shopping,172.05,Upi,Myntra,2026-04,Tuesday,1
+EXP-001136,2026-04-07,Food,19.26,Netbanking,Office Canteen,2026-04,Tuesday,1
+EXP-000599,2026-04-07,Shopping,245.84,Upi,Myntra,2026-04,Tuesday,1
+EXP-001332,2026-04-08,Shopping,378.83,Upi,Amazon,2026-04,Wednesday,2
+EXP-001270,2026-04-08,Food,58.57,Upi,Cafe Coffee,2026-04,Wednesday,2
+EXP-001368,2026-04-08,Groceries,123.02,Netbanking,BigBasket,2026-04,Wednesday,2
+EXP-000444,2026-04-08,Others,61.96,Upi,Misc Vendor,2026-04,Wednesday,2
+EXP-000721,2026-04-09,Utilities,117.22,Upi,Broadband Provider,2026-04,Thursday,3
+EXP-001060,2026-04-09,Travel,151.91,Card,IRCTC,2026-04,Thursday,3
+EXP-001469,2026-04-10,Rent,1981.42,Upi,Property Manager,2026-04,Friday,4
+EXP-000641,2026-04-10,Groceries,112.33,Upi,BigBasket,2026-04,Friday,4
+EXP-000463,2026-04-10,Travel,163.14,Wallet,Fuel Station,2026-04,Friday,4
+EXP-001042,2026-04-10,Others,91.01,Wallet,Petty Cash,2026-04,Friday,4
+EXP-000922,2026-04-11,Entertainment,143.07,Upi,Gaming Store,2026-04,Saturday,5
+EXP-000926,2026-04-11,Entertainment,162.19,Upi,Spotify,2026-04,Saturday,5
+EXP-000523,2026-04-11,Rent,1319.22,Upi,Housing Society,2026-04,Saturday,5
+EXP-000030,2026-04-12,Healthcare,295.62,Card,Clinic,2026-04,Sunday,6
+EXP-000437,2026-04-12,Education,425.05,Upi,Book Store,2026-04,Sunday,6
+EXP-001204,2026-04-12,Food,76.94,Upi,Cafe Coffee,2026-04,Sunday,6
+EXP-000777,2026-04-13,Unknown,181.15,Cash,Netflix,2026-04,Monday,0
+EXP-001138,2026-04-13,Shopping,168.89,Card,Myntra,2026-04,Monday,0
+EXP-000632,2026-04-13,Shopping,254.37,Cash,Amazon,2026-04,Monday,0
+EXP-000834,2026-04-13,Others,79.84,Cash,Misc Vendor,2026-04,Monday,0
+EXP-000250,2026-04-13,Shopping,191.33,Card,Local Store,2026-04,Monday,0
+EXP-000063,2026-04-14,Rent,1775.74,Wallet,Housing Society,2026-04,Tuesday,1
+EXP-000027,2026-04-14,Shopping,183.39,Cash,Local Store,2026-04,Tuesday,1
+EXP-000803,2026-04-14,Groceries,96.44,Upi,Local Mart,2026-04,Tuesday,1
+EXP-000574,2026-04-14,Utilities,55.31,Card,Water Supply,2026-04,Tuesday,1
+EXP-001366,2026-04-16,Food,31.93,Card,Cafe Coffee,2026-04,Thursday,3
+EXP-001256,2026-04-16,Groceries,144.17,Card,BigBasket,2026-04,Thursday,3
+EXP-000617,2026-04-16,Groceries,105.66,Cash,Reliance Fresh,2026-04,Thursday,3
+EXP-000707,2026-04-17,Food,34.86,Wallet,Swiggy,2026-04,Friday,4
+EXP-001280,2026-04-17,Food,76.87,Upi,Cafe Coffee,2026-04,Friday,4
+EXP-000252,2026-04-17,Groceries,131.47,Card,BigBasket,2026-04,Friday,4
+EXP-001189,2026-04-17,Education,555.03,Card,Training Center,2026-04,Friday,4
+EXP-000883,2026-04-18,Rent,1556.35,Upi,Housing Society,2026-04,Saturday,5
+EXP-001051,2026-04-18,Groceries,105.89,Upi,Local Mart,2026-04,Saturday,5
+EXP-001319,2026-04-18,Food,47.32,Netbanking,Cafe Coffee,2026-04,Saturday,5
+EXP-000143,2026-04-18,Utilities,160.36,Upi,Broadband Provider,2026-04,Saturday,5
+EXP-001271,2026-04-18,Shopping,269.48,Card,Flipkart,2026-04,Saturday,5
